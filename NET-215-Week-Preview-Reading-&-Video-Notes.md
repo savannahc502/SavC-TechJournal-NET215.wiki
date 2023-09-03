@@ -21,9 +21,31 @@ OSI and TCP/IP Models:
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/9e54f3df-1c16-4db3-a500-43c9245c13d5)
 
 ***
+## Pakcet Headers Video: 
 
-## OSI Model Review: 
+***
 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/eb225983-de7a-4d3c-85be-a6656b5b92eb)
+## OSI Model Review Video: 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/eb225983-de7a-4d3c-85be-a6656b5b92eb) vs. ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/64e60e01-b6d1-4668-83d4-c7a3fee14c0b)
 
+Layer 7 Application: 
+* Closet to the end user, the protocols used by the applications that users interact with directly. Ex. Email, web browsing, telephones. 
+
+Layer 6 Presentation: 
+* Presents data for the application or network. Ex. encryption and decryption of data
+
+Layer 5 Session:
+* Functions involving setup, coordination, and termination between applications at the end of the session. 
+
+Layer 4 Trasport: 
+*  Communication from an application on one computer to an application on another computer. This includes setting specifications for the maximum rate a receiver can accept data, mechanisms to avoid network congestion, and data arriving in the correct order. 
+
+Layer 3 Network: 
+* Specifying communications across the internet. This includes logical addressing (IPs), packet forwarding, and packet routing. 
+
+Layer 2 Data Link: 
+*  Node-to-node data transfer. Network Adapters (NICs) use MAC Addresses to send packets to the next NIC. 
+
+Layer 1 Physical: 
+* How the data is actually physically sent between the nodes. 
