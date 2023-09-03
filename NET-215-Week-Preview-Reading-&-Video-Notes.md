@@ -16,4 +16,14 @@ Benefits of a Layering Model:
 * Prevents new technologies from interfering with technologies of different layers
 * Provides a common language to networking professionals
 
+OSI and TCP/IP Models: 
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/9e54f3df-1c16-4db3-a500-43c9245c13d5)
+
+***
+
+## OSI Model Review: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/eb225983-de7a-4d3c-85be-a6656b5b92eb)
+
+
