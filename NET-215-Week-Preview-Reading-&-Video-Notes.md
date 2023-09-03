@@ -1,5 +1,19 @@
 # Week 2 Preview: Packet Headers, OSI Review, Layering Models 
 
+## Important Notes from David Ginter (Copied from Canvas)
+
+All of the specifications needed to connect network nodes and communicate between them.
+
+Every layer of the OSI would have specifications written for it. 
+
+The lower layers specify how the bits are physically transmitted from one location to another, typically over electrical cables, fiber optic cables, or radio waves.  There is the hardware on the network devices which translates the signaling on the physical media and converts it to bits. The bits are transferred to the next layers implemented in software on the nodes
+
+The two layers that implement routing and messaging (network and transport layers in OSI) are what are most commonly thought of when referring to network protocols. This software needs to be installed into the kernel of the OS of the nodes. TCP/IP has consistently dominated these layers starting in 1995. IP implements addressing protocol and routing procedures. TCP implements end-to-end, connection-oriented, reliable connections. 
+
+The top layers implement the services and service requests for the high-layer protocols. These services include web access, file transfer, messaging protocols, file transfers, and all of the other services that make the network useful
+
+***
+
 ## Layering Models Video: 
 
 * A `Network Protocol` defines rules and conventions for communications between network devices. 
