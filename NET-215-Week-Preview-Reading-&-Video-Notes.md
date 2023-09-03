@@ -21,7 +21,22 @@ OSI and TCP/IP Models:
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/9e54f3df-1c16-4db3-a500-43c9245c13d5)
 
 ***
-## Pakcet Headers Video: 
+
+## Packet Headers Video: 
+
+* Protocol implementations follow the layering model to pass the output from a protocol in one layer to the input protocol in the next. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/7f541ab3-5f0a-43fe-b133-a130ae0ba058)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/21dd19a6-8393-489f-be48-9fb71dc24ebe)
+
+Headers and Layers: 
+* Each layer of protocol software ensures that the message arrives as expected, meaning the software on the two machines must exchange information. Additional information added by a protocol is known as a `header`, which is added by the sending layer.  
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/e997b68d-2779-44e0-9eac-b06286a8f0b7)
+
+* When data gets passed down through the different layers, it gets `encapsulated`(wrapped) with headers that contain the metadata needed for the layer. 
+* `As the packet moves closer to the physical layer, it adds a header layer. Once it's on the receiving computer, the header is removed as it climbs back up the OSI model.`
 
 ***
 
