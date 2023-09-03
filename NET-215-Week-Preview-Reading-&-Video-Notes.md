@@ -8,4 +8,12 @@
 
 Two Types of Networking Models: 
 * `Protocol Model`: Matches the structure of a particular protocol suite. TCP/IP is a protocol model because it describes the specific functions that occur at each layer of protocols within the TCP/IP suite. 
-* `Reference Model`: A type of layering model, which provides consistency by describing what has to be done at each layer but not how it should be done (aka it doesn't define implementation). The most common example is the `OSI Model`. 
+* `Reference Model`: A type of layering model, which provides consistency by describing what has to be done at each layer but not how it should be done (aka it doesn't define implementation). The most common example is the `OSI Model`.
+
+Benefits of a Layering Model: 
+* Assists in protocol design because it defines what has to occur at each layer/step
+* Fosters competition/collaboration
+* Prevents new technologies from interfering with technologies of different layers
+* Provides a common language to networking professionals
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/9e54f3df-1c16-4db3-a500-43c9245c13d5)
