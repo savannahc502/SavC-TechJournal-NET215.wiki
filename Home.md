@@ -4,3 +4,5 @@ Welcome to the SavC-TechJournal-NET215 wiki! This chronicles my labs and notes f
 [[NET-215 Week Preview Reading & Video Notes]]
 
 [[Week 1: Intro to Wireshark, Protocols, and Headers]]
+
+[[Week 2: OSI and TCP/IP Models]]
