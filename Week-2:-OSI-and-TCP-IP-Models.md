@@ -5,21 +5,23 @@
 **I. Observe a simple capture - Ping the Default Gateway**
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/3d6098ac-9f25-46f3-b36b-f725e2dd2a14)
+
 Run `ipconfig /all` to get the default gateway address of 192.168.3.250. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/bec367b6-11a2-4ae5-b676-402c87078637)
+
 Ping the default gateway while simultaneously running a Wireshark capture of the ethernet interface. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/88ca9c0b-5c50-4540-83d2-aa4cb651ac03)
 
 The pink highlights in the Wireshark capture above show the ICMP ping request going through four times for the four packets that were sent and received. Open the Ethernet II header to see the source and destination MAC addresses. 
-1.      ICMP Ping Request Source MAC Address: 48:21:0b:33:57:a8
-1. 	ICMP Ping Request Destination MAC Address: d0:81:c5:23:bd:80
-1. 	ICMP Ping Response Source MAC Address: d0:81:c5:23:bd:80
-1. 	ICMP Ping Response Destination MAC Address: 48:21:0b:33:57:a8
+* ICMP Ping Request Source MAC Address: 48:21:0b:33:57:a8
+* ICMP Ping Request Destination MAC Address: d0:81:c5:23:bd:80
+* ICMP Ping Response Source MAC Address: d0:81:c5:23:bd:80
+* ICMP Ping Response Destination MAC Address: 48:21:0b:33:57:a8
+> Using the information above, the source MAC address would be the same as my workstation’s `NIC (Network Interface Controller)` MAC address. The NIC of a device assigns the MAC address, and since my workstation was sending the packet out to the gateway, its NIC MAC is 48:21:0b:33:57:a8. Conversely, the Default Gateway Router Interface’s NIC MAC is  d0:81:c5:23:bd:80. 
 
-What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)? 
-> Using the information above, the source MAC address would be the same as my workstation’s NIC MAC address. The NIC of a device assigns the MAC address, and since my workstation was sending the packet out to the gateway, its NIC MAC is 48:21:0b:33:57:a8. Conversely, the Default Gateway Router Interface’s NIC MAC is  d0:81:c5:23:bd:80. 
+*** 
 
 **II. Observe a simple capture - Ping other LAN  IP addresses**
 
@@ -30,27 +32,28 @@ Next ping IP address of neighbor, 192.168.3.118.
 * ICMP Ping Request Source MAC Address: 48:21:0b:33:57:a8 (my workstation again)
 * ICMP Ping Request Destination MAC Address: 48:21:0b:33:5e:a7
 
-What is the MAC address of your neighbor's PC? If the ping fails, what do you think might be the cause?
 > The MAC address of my neighbor’s PC is 48:21:0b:33:5e:a7, because that is the destination MAC address of the capture. The ping did not fail because their workstation is powered on. 
+
+*** 
 
 **III. Review the packet headers and relate to the OSI reference model**
 
-Inspect an ICMP Echo (Ping Request Packet) in Wireshark. 
+Information from David Ginter on Champlain College's Canvas:
 * Frame n: This provides general info on the packet
 * Ethernet: This contains the decode of the bits in the Ethernet Header (Layer 2)
 * Internet Protocol Version 4: Contains the decode of the IP v4 Header (Layer 3)
 * Internet Control Message Protocol: Contains the decode of the ICMP Header
 
-Answer the following questions:
+Answer the following questions about an ICMP Ping Request Packet:
 
-Identify the field in the Ethernet header that indicates the next layer's header: 
+"Identify the field in the Ethernet header that indicates the next layer's header": 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/9a8d6694-e878-4d76-93c8-72bd47954bfe)
 
-Identify the field in the IPv4 header that indicates the next layer's header:
+"Identify the field in the IPv4 header that indicates the next layer's header":
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/dde2d57f-2422-496c-9798-a56dab000154)
 
-Look at the very first 6 bytes in the packet- what is the purpose/role of those bytes?
+"Look at the very first 6 bytes in the packet- what is the purpose/role of those bytes?"
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/53529332-0de1-47b8-9a29-30b857ae0beb)
