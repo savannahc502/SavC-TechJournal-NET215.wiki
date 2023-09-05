@@ -34,6 +34,9 @@ OSI and TCP/IP Models:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/9e54f3df-1c16-4db3-a500-43c9245c13d5)
 
+* RIP should be RIPv2
+* The session layer in TCP/IP gets split between the application and transport because of the 3-way handshake. 
+
 ***
 
 ## Packet Headers Video: 
