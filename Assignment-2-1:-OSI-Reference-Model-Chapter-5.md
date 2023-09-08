@@ -56,5 +56,14 @@ _**Protocols: Horizontal (Corresponding Layer) Communication**_
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/6cec469b-70b5-40d8-a9aa-78063219ed62)
 
 _**Data Encapsulation, Protocol Data Units (PDUs), and Service Data Units (SDUs)**_
+* Messages sent between protocols are called `protocol data units (PDUs)`.
+* Communications are logical, except for layer 1 which is hardware. 
+* "The message used to communicate information for a particular protocol is called its `protocol data unit (PDU)` in OSI model terminology. That PDU is passed down to the next lower layer for transmission; since that layer is providing the service of handling that PDU, it is called the lower layer's `service data unit (SDU)`. The SDU is encapsulated into that layer's own PDU and, in turn, sent to the next lower layer in the stack, proceeding until the physical layer is reached. The process is reversed on the recipient device. In summary, a layer N PDU is a layer N-1 SDU, which is encapsulated into a layer N-1 PDU."
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/1e5fad9d-ffd0-48ae-b43f-e9dc76af62da)
 
 **_Indirect Device Connection and Message Routing_**
+
+"In the OSI model, the process of routing occurs when data is sent not directly from transmitter to ultimate recipient, but indirectly through the use of an intermediate system. That device, normally called a router, connects to two or more physical networks, and thus has multiple interfaces to layer 2. When it receives data, the data passes up only to the network layer, where it is repackaged and then sent on the next leg of its journey over the appropriate layer 2 interface."
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/48d5b253-a2c8-4ce1-90d7-dfc425b86710)
