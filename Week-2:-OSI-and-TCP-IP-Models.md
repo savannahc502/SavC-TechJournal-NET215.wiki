@@ -57,3 +57,7 @@ Answer the following questions about an ICMP Ping Request Packet:
 "Look at the very first 6 bytes in the packet- what is the purpose/role of those bytes?"
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/53529332-0de1-47b8-9a29-30b857ae0beb)
+
+***
+
+# **Lab 2-2: Packet Headers**
