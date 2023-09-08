@@ -74,5 +74,11 @@ Instructions: Observe the OSI model using a Wireshark Packet.
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/40543733-43fd-44e8-a653-91e1d20a212c)
 
 * Click on the Ethernet II header to highlight the bytes. 
-* How many bytes are included in the Ethernet header?: 
-* Which bytes represent the destination MAC? Which bytes represent the source MAC?: 
+
+**How many bytes are included in the Ethernet header?:** 14 bytes
+
+> 8 bits make up 1 byte. All hexadecimal characters represent 4 bits, so two hexadecimal characters are 1 byte. Since there are 14 sets of two hexadecimal characters, the Ethernet II header contains 14 bytes.
+ 
+**Which bytes represent the destination MAC? Which bytes represent the source MAC?:** 
+* The first six bytes represent the destination MAC (84 17 ef eb d1 bb)
+* The six bytes after that represent the source MAC (28 3a 4d 84 e1 7f).  
