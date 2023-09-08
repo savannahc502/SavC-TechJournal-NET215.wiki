@@ -61,3 +61,5 @@ Answer the following questions about an ICMP Ping Request Packet:
 ***
 
 # **Lab 2-2: Packet Headers**
+
+Instructions: Observe the OSI model using a Wireshark Packet.
