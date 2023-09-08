@@ -63,3 +63,8 @@ Answer the following questions about an ICMP Ping Request Packet:
 # **Lab 2-2: Packet Headers**
 
 Instructions: Observe the OSI model using a Wireshark Packet.
+
+Open the Wireshark packet and notice the singular packet, as shown below: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/f56a18d1-d691-4d88-b6c5-170e34bf82d9)
+
