@@ -1,5 +1,3 @@
-# Week 2 Preview: Packet Headers, OSI Review, Layering Models 
-
 ## Important Notes from David Ginter (Copied from Canvas)
 
 All of the specifications needed to connect network nodes and communicate between them.
