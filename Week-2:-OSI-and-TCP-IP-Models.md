@@ -64,7 +64,15 @@ Answer the following questions about an ICMP Ping Request Packet:
 
 Instructions: Observe the OSI model using a Wireshark Packet.
 
-Open the Wireshark packet and notice the singular packet, as shown below: 
-
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/f56a18d1-d691-4d88-b6c5-170e34bf82d9)
+* Open the Wireshark packet and notice the singular packet, as shown above: 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/72b46c46-af58-4432-aa88-d7318d30d8e6)
+* Notice the raw bytes of the packets, which are shown in the bottom-most window of Wireshark.
+* When you click on one of the headers, it will highlight the raw bytes that pertain to that header in the packet. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/40543733-43fd-44e8-a653-91e1d20a212c)
+
+* Click on the Ethernet II header to highlight the bytes. 
+* How many bytes are included in the Ethernet header?: 
+* Which bytes represent the destination MAC? Which bytes represent the source MAC?: 
