@@ -64,6 +64,8 @@ Answer the following questions about an ICMP Ping Request Packet:
 
 Instructions: Observe the OSI model using a Wireshark Packet.
 
+`_Wireshark Capture tcipg.pcapng:_`
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/f56a18d1-d691-4d88-b6c5-170e34bf82d9)
 * Open the Wireshark packet and notice the singular packet, as shown above: 
 
@@ -82,3 +84,20 @@ Instructions: Observe the OSI model using a Wireshark Packet.
 **Which bytes represent the destination MAC? Which bytes represent the source MAC?:** 
 * The first six bytes represent the destination MAC (84 17 ef eb d1 bb)
 * The six bytes after that represent the source MAC (28 3a 4d 84 e1 7f).  
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/28c93eea-ea8d-44a6-96c5-68d9272f880e)
+* Click on the Internet Protocol Version 4 header in the middle window, as shown above. **How many bytes are included in this header?:** 20 bytes 
+
+**Why is the packet's Ethernet header the first bytes we see in the packet?** This is because a connection must first be established when a packet is being sent. The addresses of the source and destination must be known first before data can be transmitted between the two locations. 
+
+`_Wireshark Capture switch_ping.pcapng:_`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/510da631-f356-4abd-b078-4750d9383d17)
+
+**How many bytes are included in the Ethernet header of the ARP response packet (the second one in the capture)? How many are included in the Ethernet footer (i.e. padding) of this packet?** 
+* 32 bytes are in the Ethernet II header total of the ARP response packet. The beginning part of the Ethernet header has 14 bytes, and the footer/padding makes up the 18 other bytes. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/c5577975-50f5-48be-87c3-9791ce36a7db)
+
+**Why is there a footer/padding included in the response packet?** (Hint: Check out the 'ARP Request' section at https://www.practicalnetworking.net/series/arp/traditional-arp/). 
+* ARP requests and responses only take up 46 bytes of data. However, the minimum size for a packet is 64 bytes. So, the ARP adds on the padding to fill in the extra space it does not use. 
