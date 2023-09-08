@@ -1,4 +1,4 @@
-# **1. Lab 2-1: Intro to Wireshark**
+# **Lab 2-1: Intro to Wireshark**
 
 Instructions: "Wireshark is a valuable tool in networking and security. The packet capture for this lab is in Google Drive. The purpose of this activity is to refresh and augment your existing Wireshark knowledge and skill as well as initiate reasoning associated with TCP/IP communications. You will analyze the network traffic from a simple web page transfer.  While answering the questions, try to think about the concepts involved rather than just getting a number to fill in."
 
