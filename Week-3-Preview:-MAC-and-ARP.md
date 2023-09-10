@@ -17,8 +17,11 @@
 * Address Resolution is local to a network 
 * ARP (Address Resolution Protocol) encodes an IP address of the intended recipient in a broadcast message for the entire local network to allow the recipient to respond with its MAC address. 
 > FF:FF:FF:FF:FF:FF for the Ethernet broadcasts and 255.255.255.255 for the IP broadcasts 
-> When the broadcast is sent, the target MAC will be all zeros, and the Broadcast MAC will be all Fs. 
+
+> When the broadcast is sent, the target MAC will be all zeros, and the Broadcast MAC will be all Fs.
+ 
 > MAC Addresses are always 6 bytes in length, and IP addresses are 4 bytes. 
+
 > 8 bits make up 1 byte. All hexadecimal characters represent 4 bits, so two hexadecimal characters are 1 byte.
 
 **ARP Order of Request**
