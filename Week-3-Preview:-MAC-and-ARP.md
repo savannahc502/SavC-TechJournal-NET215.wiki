@@ -75,7 +75,7 @@
 
 * The addresses used in a Ethernet Header are MAC addresses. 6 bytes in hexadecimal form (BB-01-AC-LK-09-89). 
 * First three bytes are the manufacturer address (OUI) and the last three are the device/vendor unique address assigned by the manufacturer. 
-* `Organizational Unit Organizer (OUI)` = the first 24 bits/3bytes of a MAC address for a network-connected device, which indicate the specific vendor for that device. The IEEE assigns OUIs to vendors.
+* `Organizational Unique Organizer (OUI)` = the first 24 bits/3bytes of a MAC address for a network-connected device, which indicate the specific vendor for that device. The IEEE assigns OUIs to vendors.
 * The `Type Field` in an ethernet frame and MAC Header indicates what protocol to use. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/4fa40be2-866c-4589-871e-7ac0145dd4ba)
