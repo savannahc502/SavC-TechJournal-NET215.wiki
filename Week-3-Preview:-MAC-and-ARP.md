@@ -20,7 +20,7 @@
 
 > When the broadcast is sent, the target MAC will be all zeros, and the Broadcast MAC will be all Fs.
  
-> MAC Addresses are always 6 bytes in length, and IP addresses are 4 bytes. 
+> MAC Addresses are always 6 bytes (48bits) in length, and IP addresses are 4 bytes (32bits). 
 
 > 8 bits make up 1 byte. All hexadecimal characters represent 4 bits, so two hexadecimal characters are 1 byte.
 
