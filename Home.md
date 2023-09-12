@@ -8,6 +8,6 @@ Welcome to the SavC-TechJournal-NET215 wiki! This chronicles my labs and notes f
 
 ## [[Week 2: OSI and TCP/IP Models]]
 
-[[Assignment 2-1: OSI Reference Model Chapter 5]]
-
 [[Week 3 Preview: MAC and ARP]]
+
+[[Assignment 2-1: OSI Reference Model Chapter 5]]
