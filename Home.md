@@ -1,4 +1,4 @@
-Welcome to the SavC-TechJournal-NET215 wiki! This chronicles my labs and notes from Champlain College's NET-215 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials.
+Welcome to the SavC-TechJournal-NET215 wiki! This chronicles my labs and notes from Champlain College's NET-215 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. Coping material from this page is discouraged due to the possibility that you may be committing plagiarism or copyrighting. 
 
 The titles of the week lead to the lab notes, and the sub headers underneath link to the readings and other assignments.  
 
@@ -16,3 +16,4 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 ## [[Week 3: Layer 2 Addressing and ARP]]
 
+[[Assignment 3-1: ARP Questions]]
