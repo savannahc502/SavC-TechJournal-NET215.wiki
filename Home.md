@@ -1,4 +1,6 @@
-Welcome to the SavC-TechJournal-NET215 wiki! This chronicles my labs and notes from Champlain College's NET-215 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. 
+Welcome to the SavC-TechJournal-NET215 wiki! This chronicles my labs and notes from Champlain College's NET-215 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials.
+
+The titles of the week lead to the lab notes, and the sub headers underneath link to the readings and other assignments.  
 
 ***
 
@@ -11,3 +13,6 @@ Welcome to the SavC-TechJournal-NET215 wiki! This chronicles my labs and notes f
 [[Week 3 Preview: MAC and ARP]]
 
 [[Assignment 2-1: OSI Reference Model Chapter 5]]
+
+## [[Week 3: Layer 2 Addressing and ARP]]
+
