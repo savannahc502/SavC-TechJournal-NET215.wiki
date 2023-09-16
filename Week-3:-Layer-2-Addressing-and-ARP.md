@@ -27,4 +27,4 @@
 * Reply Destination MAC:  00:0c:29:aa:19:9e
 * ARP protocol only works with the LAN since it is communicating about data-link layer information, aka hardware information (the MAC is assigned by the hardware NIC). So, when a ping is sent outside of the LAN, the ARP protocol can only let us know the gateway’s MAC address in response since it is the closest to the edge of the LAN. 
 
-# **Lab 3-2: ARP Observation Lab**
+# **Lab 3-2: MAC OUI and MAC Spoofing Lab**
