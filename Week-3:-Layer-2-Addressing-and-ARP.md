@@ -28,3 +28,34 @@
 * ARP protocol only works with the LAN since it is communicating about data-link layer information, aka hardware information (the MAC is assigned by the hardware NIC). So, when a ping is sent outside of the LAN, the ARP protocol can only let us know the gateway’s MAC address in response since it is the closest to the edge of the LAN. 
 
 # **Lab 3-2: MAC OUI and MAC Spoofing Lab**
+
+**_Objective_**: "Understand the Organization Unit Identifier in a MAC address and observe the potential of MAC address spoofing"
+
+_**Goals**_: "Identify and decode the MAC address OUI. Use a MAC changing tool to spoof a MAC address"
+
+"_**The OUI:**_
+* The first 24 bits of a MAC address for a network-connected device, which indicate the specific vendor for that device.
+* The IEEE assigns OUIs to vendors
+* OUI Lookup Site: https://www.wireshark.org/tools/oui-lookup.html 
+* Remember: second 24 bits of MAC is the unique serial assigned to the device by the manufacturer"
+
+_**Procedure**_: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/75ec98f4-46e4-4883-a61e-f095606800a1)
+* Use _ip route_ to find the default gateway (192.168.3.250)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/af563798-57b4-46ed-bc99-7f3f30150b39)
+* Do a Wireshark capture while pinging the default gateway. The goal is to find the default gateway's MAC address (d0:81:c5:23:bd:80)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/0921e235-f1b2-4490-90ef-6ceeccb03af4)
+* Using the Wireshark OUI lookup (https://www.wireshark.org/tools/oui-lookup.html), type in the defualt gateway's MAC address to get the OUI number and vendor info --> D0:81:C5 Juniper Networks
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/bf53d295-b34a-4e5e-8b23-bdb031fa0d74)
+* MAC addresses are assigned on NIC hardware. However, VMs and some USB reliant NICs have to use software in order to assign a MAC. Thus, the MAC address can be changed. 
+* You can spoof MAC addresses on the kali linux vm 
+* Above picture shows the `macchanger` command that allows MACs to be changed, with the `--help` command to show all options. 
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/aca53a03-bd08-4576-b992-2c7b0b7b64ec)
+* Type `macchanger -s eth0` to see the current MAC and permanent MAC. 
+
