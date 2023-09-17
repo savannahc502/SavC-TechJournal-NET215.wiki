@@ -59,3 +59,9 @@ _**Procedure**_:
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/aca53a03-bd08-4576-b992-2c7b0b7b64ec)
 * Type `macchanger -s eth0` to see the current MAC and permanent MAC. 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/0791bd9a-3f0e-4a5c-9192-a8a6087b9040)
+* Find an OUI you want to use to spoof the MAC -- I chose the Atari 00:00:36. The lab asked us to use the serial de:fa:ce
+* Use the commad `sudo macchanger -m xx:xx:xx:de:fa:ce eth0`, where xx:xx:xx is the spoofed OUI.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/687008f5-eed2-4179-885a-5841adc309d2)
+* Here you can see the spoofed MAC address. 
