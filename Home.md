@@ -19,3 +19,5 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Assignment 3-1: ARP Questions]]
 
 [[Week 4 Preview: Dynamic Routing, RIP, ICMP, and More]]
+
+## [[Week 4: Layer 3 IP Addressing and Headers]]
