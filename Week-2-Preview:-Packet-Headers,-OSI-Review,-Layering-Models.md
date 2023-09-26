@@ -51,6 +51,7 @@ Headers and Layers:
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/e997b68d-2779-44e0-9eac-b06286a8f0b7)
 
 * When data gets passed down through the different layers, it gets `encapsulated`(wrapped) with headers that contain the metadata needed for the layer. 
+* The process of prepending and appending bits to the data is known as `encapsulation`. 
 * `As the packet moves closer to the physical layer, it adds a header layer. Once it's on the receiving computer, the header is removed as it climbs back up the OSI model.`
 
 ***
