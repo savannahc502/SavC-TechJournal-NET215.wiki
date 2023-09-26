@@ -24,6 +24,8 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 [[Week 5 Preview: Subnet Masks and IP Intro]]
 
+[[Assignment 4-1: Interior Routing Protocol Research]]
+
 ***
 
 Useful Links:
