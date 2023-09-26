@@ -23,3 +23,8 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 ## [[Week 4: Layer 3 IP Addressing and Headers]]
 
 [[Week 5 Preview: Subnet Masks and IP Intro]]
+
+***
+
+Useful Links:
+* https://quizlet.com/377003268/network-protocols-midterm-review-flash-cards/
