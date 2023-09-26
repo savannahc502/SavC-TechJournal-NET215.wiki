@@ -5,7 +5,7 @@
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/5217e9aa-0677-49cf-aedf-56c338e86647)
 
 ## Dynamic Routing Intro Video
-* `Routing protocols` are used to exchange routing information between routers, and such information is used to build the routing table. 
+* `Routing protocols` are used to exchange routing information between routers, and such information is used to build the routing table. This is used when the final destination of a packet is on another network and the datagram must be delivered. Layer three. 
 
 _**Two Types of Routing Protocols:**_
 1. `Interior Gateway Protocols (IGPs)`: Refers to processes running on routers inside an organization's network. Commonly used IGPs are `Routing Information Protocol (RIPv2)` and `Open Shortest Path First (OSPF)`.
