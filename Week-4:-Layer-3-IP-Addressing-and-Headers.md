@@ -1,3 +1,6 @@
+# Lab 4-1: IP/ICMP Lab
+
+
 # Lab 4-2: Packet Tracer - Single Router Lab
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/0987cbea-3862-443e-8d91-a23a692d3796)
