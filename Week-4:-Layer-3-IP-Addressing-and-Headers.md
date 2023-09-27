@@ -22,3 +22,7 @@ Reference: https://obkio.com/blog/traceroutes-what-are-they-and-how-do-they-work
 * This is a screenshot of the IOS Command Line Interface (CLI) of the commands that went through while I was using the config tab in the router. 
 
 More documentation on how to use the basic features of Packet Tracer can be found in my NET-150 notes here: https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/NET-150_SP23#week-2-creating-and-observing-lans. 
+
+# Lab 4-3: Packet Tracer - 2 Router Lab
+
+
