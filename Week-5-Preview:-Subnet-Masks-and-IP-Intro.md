@@ -7,7 +7,7 @@
 [More Notes on Classic Subnetting](https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/NET-150_SP23#week-6-ip-addressing )
 
 Let's take the IP address 129.170.56.45/24
-- /24 is the number of 1s out of 32 (4 Octets) when converted to binary, which is designated to the Net ID. So, /24 CIDR in binary is 11111111 11111111 11111111 00000000. 
+- /24 is the number of 1s out of 32 (4 Octets), when converted to binary, that are designated to the Net ID. So, /24 CIDR in binary is 11111111 11111111 11111111 00000000. 
   - Convert 11111111 11111111 11111111 00000000 to dotted decimal > 255.255.255.0
   - So, /24 CIDR is the 255.255.255.0 subnet mask. 
 - **The CIDR shows the subnet mask with an IP address as shorthand, which is why we started with 129.170.56.45/24** 
