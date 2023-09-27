@@ -30,3 +30,8 @@ enable
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/3f5b1bb8-4ffe-414d-81cd-b2f2d1f80502)
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/31ff9ae4-96b6-422f-ac6d-df2ac1d2a87a)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/167b34e2-8ace-42a9-b335-b976d7979239)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/6028ed10-18f5-440b-8144-12f686273e0b)
