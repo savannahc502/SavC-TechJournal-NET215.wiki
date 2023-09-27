@@ -1,6 +1,46 @@
-## Subnet Masks Intro Video
+## Subnet Masks Video
+
+* IP address have both the Network ID and the Host ID, with the Network ID at the beginning of the address
+  - IP addresses are always 32 bits long
+  - Net IDs can be 9-32 bits, and the Host ID is the leftover bits
+  - Subnet Masks define how many bits are in the Net ID
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/20b7850a-2e1a-4be0-8e8a-c0584c687eba)
+
+* Subnet Masks use 1s and 0s to indicate the corresponding bit of the IP address
+  - The network ID is set to 1, and the host ID is set to 0 
+  - Subnets can be displayed as Dotted Decimal Notation (255.255.192.0) or as CIDR Notation (/18)
+    - These are both ways to represent 1111111 1111111 11000000 00000000
+
+* Memorizing the first 8 places in binary can help
+  - The highest value in an octet is 255 (11111111)
+    - 128+64+32+16+8+4+2+1 = 255
+
+Examples of CIDR Conversion from Video: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/b52e0c75-872b-4058-9344-5d931d5d18af)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/e76f6b68-14a7-46b2-abf4-4fd7c7b11241)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/01b2713f-b8a7-4250-bbed-db8e9c280c01)
 
 ## IP Address Intro Video
+
+MAC Addresses Vs. IP Addresses
+* MAC Addresses: 
+  - Burned into the NIC
+  - Layer 2
+  - Used by NIC to receive packets
+* IP Addresses: 
+  - Assigned by Net Admin (Static or Dynamic)
+  - Layer 3
+  - Uniquely identifies a host on the network 
+
+IP Addresses: 
+* 32-bit number (string of 0s and 1s)
+* Displayed as four 8-bit numbers with dots in between 
+* Converted to dotted decimal notation for us to read easier
+
 
 ## BitWise Math for Subnetting
 
