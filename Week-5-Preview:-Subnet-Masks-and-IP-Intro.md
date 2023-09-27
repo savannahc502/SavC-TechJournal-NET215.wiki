@@ -25,10 +25,10 @@ To determine usable hosts of a network using the subnet mask, take 2 to the powe
 **Bitwise AND Operations**
 
 Information: 
-/24 CIDR: 255.255.255.0
-/24 Binary: 1111111 1111111 1111111 0000000
-IP Address: 129.170.56.45
-IP in Binary: 10000001 10101010 00111000 00101101
+* /24 CIDR: 255.255.255.0
+* /24 Binary: 1111111 1111111 1111111 0000000
+* IP Address: 129.170.56.45
+* IP in Binary: 10000001 10101010 00111000 00101101
 
 
 Bitwise AND Operations:
