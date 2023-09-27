@@ -25,4 +25,8 @@ More documentation on how to use the basic features of Packet Tracer can be foun
 
 # Lab 4-3: Packet Tracer - 2 Router Lab
 
+https://www.geeksforgeeks.org/router-configuration-with-cisco-packet-tracer/
+enable 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/3f5b1bb8-4ffe-414d-81cd-b2f2d1f80502)
 
