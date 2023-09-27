@@ -2,7 +2,7 @@
 
 ## IP Address Intro Video
 
-## BitWise Math on Notebook Paper
+## BitWise Math for Subnetting
 
 [More Notes on Classic Subnetting](https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/NET-150_SP23#week-6-ip-addressing )
 
