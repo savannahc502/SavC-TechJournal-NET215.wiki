@@ -49,4 +49,5 @@ So, 129.170.56.45/24 has a Network ID of 129.170.56.0 and a Host ID of 0.0.0.45.
 ### Helpful Websites: 
 * Spreadsheet with Auto Conversion: https://docs.google.com/spreadsheets/d/1xds_hJPDDlFM9qNI43pHYjBQlq55hr4hATYmNKOjU1Y/edit#gid=0
 * https://techlibrary.hpe.com/docs/otlink-wo/CIDR-Conversion-Table.html
-
+* https://www.baeldung.com/cs/subnet-and-host-from-ip
+* https://flylib.com/books/en/2.56.1.54/1/
