@@ -1,4 +1,4 @@
-NET-215 LAB 5-1: Subnetting Worksheet
+# LAB 5-1: Subnetting Worksheet
 
 Challenge 1: Binary Decode of IP
 * Fill in the following table with the binary representations of the given IP/subnet mask combinations. Make Network ID bits RED, Make Host ID Bits BLUE
