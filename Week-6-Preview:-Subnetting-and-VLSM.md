@@ -6,6 +6,8 @@
 
 ## Week 6 Preview Quiz Notes
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/4f0ddd57-cb88-4fb1-9e79-6baa28e114f6)
+
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/2cd930ff-22c1-4c8d-8d23-9e064568ea0c)
 
