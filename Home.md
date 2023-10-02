@@ -26,6 +26,10 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 [[Assignment 4-1: Interior Routing Protocol Research]]
 
+## [[Week 5: IP Addressing and Quiz 1]]
+
+[[Week 6 Preview: Subnetting and VLSM]]
+
 ***
 
 Useful Links:
