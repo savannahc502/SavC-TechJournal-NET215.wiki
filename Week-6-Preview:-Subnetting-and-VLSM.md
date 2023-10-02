@@ -14,13 +14,13 @@
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/f8c4e1c1-7857-480b-812e-3d487bb6de68)
 
 ### Helpful Subnetting Links
-* IP Calculator: https://jodies.de/ipcalc
-* VLSM Calculator: https://subnettingpractice.com/vlsm.html
-* CIDR Conversion: https://techlibrary.hpe.com/docs/otlink-wo/CIDR-Conversion-Table.html
-* Available Hosts per Subnet: https://www.finseth.com/parts/address.php
-* Lab 7.1 Subnetting Chart from NET-150: https://docs.google.com/spreadsheets/d/1xds_hJPDDlFM9qNI43pHYjBQlq55hr4hATYmNKOjU1Y/edit#gid=0
-* NET-150 GitHub Notes IP Addressing: https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/NET-150_SP23#week-6-ip-addressing
-* NET-150 GitHub Notes Basic Subnetting: https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/NET-150_SP23#week-7-basic-subnetting
+* [IP Calculator](https://jodies.de/ipcalc)
+* [VLSM Calculator](https://subnettingpractice.com/vlsm.html)
+* [CIDR Conversion](https://techlibrary.hpe.com/docs/otlink-wo/CIDR-Conversion-Table.html)
+* [Available Hosts per Subnet](https://www.finseth.com/parts/address.php)
+* [Lab 7-1 Subnetting Chart from NET-150](https://docs.google.com/spreadsheets)
+* [NET-150 GitHub Notes IP Addressing](https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/NET-150_SP23#week-6-ip-addressing)
+* [NET-150 GitHub Notes Basic Subnetting](https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/NET-150_SP23#week-7-basic-subnetting)
 
 ### How to Implement VLSM Subnetting: 
 
