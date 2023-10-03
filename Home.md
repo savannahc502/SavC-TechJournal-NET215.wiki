@@ -42,9 +42,9 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 ## [[Week 6: Subnetting and VLSM]]
 
-* [[Week 7 Preview: IPv6]]
+* [[Assignment 6.1: Subnetting Enterprise]]
 
-* [[Assignment 6-1: Subnetting Enterprise]]
+* [[Week 7 Preview: IPv6]]
 
 ***
 
