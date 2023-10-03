@@ -28,7 +28,7 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 ## [[Week 4: Layer 3 IP Addressing and Headers]]
 
-* [[Assignment 4-1: Interior Routing Protocol Research]]
+* [[Week 4: Research on RIPv2 vs. OSPF]]
 
 * [[Week 5 Preview: Subnet Masks and IP Intro]]
 
