@@ -8,17 +8,23 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 [[Week 2 Preview: Packet Headers, OSI Review, Layering Models]]
 
-## [[Week 2: OSI and TCP/IP Models]]
 
-[[Week 3 Preview: MAC and ARP]]
+
+## [[Week 2: OSI and TCP/IP Models]]
 
 [[Week 2 Notes: OSI Reference Model Chapter 5]]
 
+[[Week 3 Preview: MAC and ARP]]
+
+
+
 ## [[Week 3: Layer 2 Addressing and ARP]]
+
+[[Assignment 3-1: ARP Questions]]
 
 [[Week 4 Preview: Dynamic Routing, RIP, ICMP, and More]]
 
-[[Assignment 3-1: ARP Questions]]
+
 
 ## [[Week 4: Layer 3 IP Addressing and Headers]]
 
@@ -26,9 +32,13 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 [[Assignment 4-1: Interior Routing Protocol Research]]
 
+
+
 ## [[Week 5: IP Addressing and Quiz 1]]
 
 [[Week 6 Preview: Subnetting and VLSM]]
+
+
 
 ## [[Week 6: Subnetting and VLSM]]
 
