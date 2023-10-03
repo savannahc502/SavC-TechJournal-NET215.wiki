@@ -12,7 +12,7 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 [[Week 3 Preview: MAC and ARP]]
 
-[[Week 2 Assignment 2.1: OSI Reference Model Chapter 5]]
+[[Week 2 Notes: OSI Reference Model Chapter 5]]
 
 ## [[Week 3: Layer 2 Addressing and ARP]]
 
