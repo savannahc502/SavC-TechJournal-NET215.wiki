@@ -1,4 +1,25 @@
 ## Subnetting Intro Video
+* Assignment of network addresses are done by the Internet Assigned Numbers Authority (IANA)
+  - For example, Champlain College uses 216.93.144.0/20 --> Champlain IPs all start with the same 20 bits
+  - ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/b79da605-b368-41f2-a33d-5f99d9439369)
+* Organizations will often break up their host bits in order to create multiple networks - this is called VLSM
+  - All 0's in the host ID refer to the network itself and cannot be assigned to a host
+  - All 1's in the host ID is the broadcast 
+  - All 0's or 1's in a subnet ID is okay
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/d5d551ed-f831-4631-8c78-d071cc8ea293)
+* All of the systems must use the first 20 bits, but the last 12 can be broken up however you want. 
+
+### Private and Reserved IP Ranges
+Private Ranges not routable on the internet: 
+* 10.0.0.0/18
+* 172.16.0.0/12
+* 192.168.0.0/16
+
+Reserved Ranges: 
+* 127.0.0.0/8 --> Loopback
+* 169.254.0.0/16 --> Link-Local Host Only
+* 224.0.0.0/4 --> Multicast
 
 ## Classful Addressing Video
 
