@@ -28,9 +28,9 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 ## [[Week 4: Layer 3 IP Addressing and Headers]]
 
-* [[Week 5 Preview: Subnet Masks and IP Intro]]
-
 * [[Assignment 4-1: Interior Routing Protocol Research]]
+
+* [[Week 5 Preview: Subnet Masks and IP Intro]]
 
 
 
