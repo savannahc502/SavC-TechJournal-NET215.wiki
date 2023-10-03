@@ -22,8 +22,19 @@ Reserved Ranges:
 * 224.0.0.0/4 --> Multicast
 
 ## Classful Addressing Video
+Some History: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/e00f047b-b756-4397-a4f8-5363bf516eb2)
+* IPv4 originally designed to have 5 default subnet masks or "classes" ^ 
+  - Had prefixes in the beginning of the address to indicate the class type
+  - ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/38874ebc-c08e-4359-990d-a29867af92a4)
+  - This was very limiting, thus CIDR was introduced to address the limitations of classful addressing 
 
 ## Creating Subnets with VLSM Video
+A Technique for figuring out subnet's CIDR:
+* Whenever you want to divide a network in half, move the netmask to the right by one. 
+* Each resulting subnet will have have half as many possible nodes
+* Keep dividing in half until you reach the desired number
 
 ## Week 6 Preview Quiz Notes
 
