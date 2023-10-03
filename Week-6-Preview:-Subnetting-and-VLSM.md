@@ -27,8 +27,20 @@ Reserved Ranges:
 
 ## Week 6 Preview Quiz Notes
 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/4f0ddd57-cb88-4fb1-9e79-6baa28e114f6)
+Had to fill out the entire table below using the following information: 
+* Main Office: 750 hosts
+* Research Lab: 400 hosts
+* Manufacturing: 400 hosts
+* Sales Office: 200 hosts
+* Telecommuter VPN: 200 hosts
 
+| Location | Network Address | Subnet Mask | CIDR | First Usable IP | Last Usable IP | 
+| -------- | --------------- | ----------- | ---- | --------------- | -------------- | 
+| Main Office | 192.168.0.0 | 255.255.252.0 | /22 | 192.168.0.1 | 192.168.3.254 | 
+| Research Lab | 192.168.4.0 | 255.255.254.0 | /23 | 192.168.4.1 | 192.168.5.254 | 
+| Manufacturing | 192.168.6.0 | 255.255.254.0 | /23 | 192.168.6.1 | 192.168.7.254 | 
+| Sales Office | 192.168.8.0 | 255.255.255.0 | /24 | 192.168.8.1 | 192.168.8.254 | 
+| Telecommuter VPN | 192.168.9.0 | 255.255.255.0 | /24 | 192.168.9.1 | 192.168.9.254 | 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/2cd930ff-22c1-4c8d-8d23-9e064568ea0c)
 
@@ -55,3 +67,7 @@ How to Implement VLSM Subnetting:
   - This means you'll often see the last usable host end in .254, unless your CIDR delegates less than 256 addresses. 
   - The first address is the network address, and the last is the broadcast address.
 * Don't forget to include the networks between routers, as they need their own IP addresses.
+
+### CIDR Handout Chart
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/4f0ddd57-cb88-4fb1-9e79-6baa28e114f6)
