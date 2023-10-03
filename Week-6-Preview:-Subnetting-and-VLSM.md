@@ -42,11 +42,17 @@ Had to fill out the entire table below using the following information:
 | Sales Office | 192.168.8.0 | 255.255.255.0 | /24 | 192.168.8.1 | 192.168.8.254 | 
 | Telecommuter VPN | 192.168.9.0 | 255.255.255.0 | /24 | 192.168.9.1 | 192.168.9.254 | 
 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/2cd930ff-22c1-4c8d-8d23-9e064568ea0c)
 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/32d3ecf9-b120-4aa9-a6ff-652b92510949)
+Had to fill out the entire table below using the following information: 
+* Foster Hall: 225 hosts
+* Skiff 100: 25 hosts
+* Joyce 310: 25 hosts
 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/f8c4e1c1-7857-480b-812e-3d487bb6de68)
+| Location | Network Address | CIDR | First Usable IP | Last Usable IP | 
+| -------- | --------------- | ---- | --------------- | -------------- | 
+| Foster Hall | 216.93.144.0 | /24 | 216.93.144.1 | 216.93.144.254 | 
+| Skiff | 216.93.145.0 | /27 | 216.93.145.1 | 216.93.145.30 | 
+| Joyce | 216.93.145.32 | /27 | 216.93.145.33 | 216.93.145.62 | 
 
 ### Helpful Subnetting Links
 * [IP Calculator](https://jodies.de/ipcalc)
