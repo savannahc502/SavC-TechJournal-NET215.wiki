@@ -9,7 +9,7 @@ Were were given the following information and asked to fill out a subnetting tab
 * Rural Clinic North = 50 hosts
 * Rural Clinic South = 50 hosts
 
-Solved it in the following order according to the chart: 
+Solved it in the following order according to the chart (went over in class): 
 
 | Location | CIDR | Mask | Network Address | First Usable IP | Last Usable IP | 
 | -------- | ---- | ---- | --------------- | --------------- | -------------- | 
