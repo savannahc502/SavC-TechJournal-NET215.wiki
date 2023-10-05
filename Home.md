@@ -50,3 +50,4 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 Useful Links:
 * https://quizlet.com/377003268/network-protocols-midterm-review-flash-cards/
+* https://www.mattcompton.dev/techjournals/resources/
