@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ## Default Routes Video
 * Routers can add a `default route` aka `gateway of last resort` to their tables that will be used if the destination network is not in the table. 
 * Do not confuse default routes with default gateways
