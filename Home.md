@@ -46,6 +46,9 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 * [[Week 7 Preview: IPv6]]
 
+
+## [[Week 7: NAT and IPv6]]
+
 ***
 
 Useful Links:
