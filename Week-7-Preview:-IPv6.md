@@ -47,7 +47,7 @@ IPv6 Packet Formats:
 
 IPv4 Exhaustion and Private IP Ranges
 * All IPv4 addresses have been assigned by the IANA
-* Organizations will use Private IP Ranges for Internal Systems (not routable on internet)
+* Organizations will use `Private IP Ranges` for Internal Systems (not routable on internet)
   - 10.0.0.0/8
   - 172.16.0.0/12
   - 192.168.0.0/16
@@ -77,12 +77,17 @@ IP Masquerading:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/fd4e0034-7878-4fc2-997a-ad3c5afa742f)
 
-Key Takeaways: 
-* 
+Key Takeaways/Overview:
+* NAT allows private IPs to use the same public IP 
+* NAT will rewrite the Layer 2 header of each packet (just like normal routing). 
+  - It will also rewrite the Layer 3 header with a new source IP address. This is why a table is needed to keep track of NAT translation, most commonly being port numbers with PAT. 
 
-## IPv6 SLAAC Video
 
 ## IPv6 Notation and Subnetting Video
+
+
+
+## IPv6 SLAAC Video
 
 ## Standout Information from Week 7 Preview Quiz
 
