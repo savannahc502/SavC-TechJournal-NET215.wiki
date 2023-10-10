@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ## Important Notes from David Ginter (Copied from Canvas)
 
 All of the specifications needed to connect network nodes and communicate between them.
