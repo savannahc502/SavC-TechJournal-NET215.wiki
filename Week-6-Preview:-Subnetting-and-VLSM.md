@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ## Subnetting Intro Video
 * Assignment of network addresses are done by the Internet Assigned Numbers Authority (IANA)
   - For example, Champlain College uses 216.93.144.0/20 --> Champlain IPs all start with the same 20 bits
