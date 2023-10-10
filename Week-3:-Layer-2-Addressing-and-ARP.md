@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 # **Lab 3-1: ARP Observation Lab**
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/13aba18b-3149-4a31-918b-91fd28510cce)
