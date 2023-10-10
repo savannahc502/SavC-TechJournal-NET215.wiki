@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ## Subnet Masks Video
 
 * IP address have both the Network ID and the Host ID, with the Network ID at the beginning of the address
