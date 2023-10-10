@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 # Lab 6-1: Subnetting Enterprise Activity
 
 Were were given the following information and asked to fill out a subnetting table: 
