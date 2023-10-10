@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/66078aa2-512f-4b63-9595-6e5122b2a8a4)
 
 ### Routing Information Protocol v2 (RIP v2):
