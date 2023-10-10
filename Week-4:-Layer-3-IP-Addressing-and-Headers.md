@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 # Lab 4-1: IP/ICMP Lab
 
 This lab used Wireshark capture to analyze ICMP packets, namely ICMP packets sent as a part of the traceroute command. 
