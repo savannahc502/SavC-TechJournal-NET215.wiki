@@ -45,7 +45,40 @@ IPv6 Packet Formats:
 
 ## NAT Intro Video
 
+IPv4 Exhaustion and Private IP Ranges
+* All IPv4 addresses have been assigned by the IANA
+* Organizations will use Private IP Ranges for Internal Systems (not routable on internet)
+  - 10.0.0.0/8
+  - 172.16.0.0/12
+  - 192.168.0.0/16
+    - NAT (Network Address Translation) allows private IP addresses to communicate with the internet.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/408d0d04-6f3a-4b49-a5ae-aa357eb8e9d4)
+* `Network Address Translation (NAT)`: Remapping one IP address network into another by modifying network address information in the IP datagram packet headers while they are in transit across a routing device. 
+  - Clients make connections outbound. The NAT-Enabled router has to translate the private IP address from the internal network to the public IP address it is being translated into. 
+    - The Router will also keep track of those translations in a `NAT Table`
+    - Allows clients to "share" public IP addresses 
+
+Overall: NAT allows the use of private IP addresses on internal networks and sharing publicly routable addresses (which are limited) on the internet. 
+* NAT can provide some security because hosts using private IPs cannot typically be accessed from outside/inbound requests. 
+
 ## PAT Intro Video
+
+IP Masquerading:
+* The private source IP address that is changed into a public IP address as the "new" source address of the outgoing IP packet. 
+  - Common on client networks (outbound connections, no servers that need to be accessed from the internet)
+* Clients inside the network can communicate outbound, but communication initiated outside the network is not allowed (like browsing a locally hosted server). 
+* Tables are kept in the router to keep track of the masked IPs
+
+`Port Address Translation (PAT)` in Servicing NAT: 
+* PAT allows aids in NAT by permitting multiple devices on a LAN to be mapped to one public IP address
+  - NAT may be implemented in different ways, but this is most common. 
+* `PAT uses the source TCP port as a way to keep track of different sessions using the same public IP`. This is kept track in a `NAT Translation Table`. An example of such a table is below. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/fd4e0034-7878-4fc2-997a-ad3c5afa742f)
+
+Key Takeaways: 
+* 
 
 ## IPv6 SLAAC Video
 
