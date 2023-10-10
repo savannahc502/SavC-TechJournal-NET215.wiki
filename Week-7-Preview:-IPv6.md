@@ -84,11 +84,51 @@ Key Takeaways/Overview:
 
 
 ## IPv6 Notation and Subnetting Video
+* IPv6 addresses use 128 bits and are written in `colon hexadecimal notation`
+  - Each group of 16 bits (2 bytes, 4 hex digits) is written in hex with a colon separating groups
+  - 8 groups total 
+  - Leading zeros can be omitted (0003 would just be 3) 
+  - A double colon (::) can be used to represent a group of zeros in the address. 
+    - fe80::200:f8ff:fe21:67cf -- the double colon represents three sets of 0s in this case
+    - Can only be used once per address 
+* Typically composed of two logical parts to make up the 128 bits:
+  - 64-bit network prefix used for routing (like Net ID)
+    - 48 bits for the `routing prefix` assigned to the organization
+    - 16 bits for `subnetting`
+  - 64 bits for the `interface ID` (like Host ID)
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/5a48a37f-f85e-42ed-9c9b-c379dfdba971)
 
+IPv6 Subnetting:
+* CIDR notation is also used for IPv6 netmasks
+  - 1090::9:900:210D:325F/60 > 60 bits for the network address, 68 for the host
 
 ## IPv6 SLAAC Video
+* Technology in IPv6 allows hosts to assign their host host ID without relying on a full DHCP server
+  - Host gets the network prefix from the local router (64 bits, net id and subnet)
+  - Gets the host ID from its MAC address
+* EUI-64 Formatting
+  - 48-bit MAC Address
+    - 1st 24bits = manufacture | 2nd 24bits = unique identifier 
+    - IPv6 adds FFFE in between to make 64 bits
+  - Add network and subnet ID in the front 
+
+Other Differences Between IPv6 and IPv4:
+* IPv6 does not use Layer 3 broadcasting: No special address designated for network broadcast, which impacts DHCP
+* No ARP: Discovery and Router Advertisements/Solicitations instead
+* ICMPv6 
+* Link-Local Addresses 
+  - An address that is assigned to an interface when it has not received an address any other way
+
 
 ## Standout Information from Week 7 Preview Quiz
-
+* Know the private IP ranges
+* Know that NAT allows outbound connection requests but not inbound 
+* Know that NAT rewrites both Layer 2 and Layer 3 headers
+* Know IPv5 connection to address exhaustion 
+* IPv6 = 128 bits
+* IPv6 headers are larger in size but have fewer fields than IPv4 headers
+* The TTL field in IPv4 corresponds to the hop limit field in IPv6
+* Double colons in an IPv6 address are only usable once per address
+* IPv6 address use 48 bits for the routing prefix (net id), 16 bits for the subnet id, and 64 bits for the interface id (host id using MAC with EUI-64). 
 
