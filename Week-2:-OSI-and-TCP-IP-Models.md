@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 # **Lab 2-1: OSI Observation Capture**
 
 **Instructions**: Use Wireshark to capture basic packet transfer and examine it with the OSI model. 
