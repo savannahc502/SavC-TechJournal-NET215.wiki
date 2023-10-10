@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 The goal is to create a subnet table using the information below: 
 * Wifi Network: 1400 Nodes
 * Central Office: 1100 Nodes
