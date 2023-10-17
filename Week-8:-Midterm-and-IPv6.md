@@ -15,3 +15,7 @@ Notes from the Lab:
 * ICMPv6 Type Code for a Ping Reply: 129
 * ARP is not part of IPv6 -- that has been built into ICMPv6 as "Neighbor Discovery" which comes in two parts: Neighbor Solicitation (135) and Neighbor advertisement (136)
 * Compare the Hop Limit field in IPv6 headers of TCP/TLS of two neighboring frames to determine routers between server and client: For example, in a capture file that held a conversation from a IPv6 based web conversation between client and server, the Frame 1 had 64 Hop limit and the Frame 2 had 58 hop limit -- 6 routers. 
+* Payload length in an IPv6 header includes both the TCP header and the data
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/20f3d030-8189-4b1f-9a76-5a55888d7f3d)
+* Network ID = Global prefix and subnet combined
