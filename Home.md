@@ -49,6 +49,13 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 ## [[Week 7: NAT and IPv6]]
 
+
+## [[Week 8: Midterm and IPv6]]
+
+* [[Assignment 8-1 IPv6 Packet Tracer]]
+
+* [[Week 9 Preview: TCP]]
+
 ***
 
 Useful Links:
