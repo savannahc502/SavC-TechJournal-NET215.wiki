@@ -1,0 +1,17 @@
+# Lab 8-1: IPv6 Lab
+
+Summary: In this lab we examined two Wireshark packets: one that we used to compare ICMP and ICMPv6, and one that we used to examine TCP. 
+
+Notes from the Lab:
+* When the MAC source address is the same, we know the packet was sent from the same device. Therefore, we can compare the IPv4 and IPv6 addresses for the same machine. In this lab, the IPv4 address was 192.168.2.9 and the IPv6 address was 2601:190:4300:3fa:4a0e:a973:2609:d295. 
+* Create a filter to see ICMP and ICMPv6 traffic: `icmp || icmpv6`
+  * Length of IPv4 ICMP Ping Packet: 74 bytes
+  * Length of ICMPv6 Ping Packet: 94 bytes
+    * Not all ICMPv6 are pings! Only those with Echo Request or Response as type
+    * Some ICMPv6 packets will be longer due to IP extension headers
+    * Typical IPv6 header is 20 bytes larger than the IPv4 header
+* Next Header Field for ICMPv6 > Hop-by-Hop Option (0) > within the header, matching section > Content = ICMPv6 (58)
+* ICMPv6 Type Code for a Ping Request: 128
+* ICMPv6 Type Code for a Ping Reply: 129
+* ARP is not part of IPv6 -- that has been built into ICMPv6 as "Neighbor Discovery" which comes in two parts: Neighbor Solicitation (135) and Neighbor advertisement (136)
+* Compare the Hop Limit field in IPv6 headers of TCP/TLS of two neighboring frames to determine routers between server and client: For example, in a capture file that held a conversation from a IPv6 based web conversation between client and server, the Frame 1 had 64 Hop limit and the Frame 2 had 58 hop limit -- 6 routers. 
