@@ -6,3 +6,25 @@ Information on this page may be paraphrased or copied from Champlain College mat
 * We were given this packet tracer file and had to follow along with the two following YouTube videos. This is the first time I am configuring IPv6 in packet Tracer. 
   - https://www.youtube.com/watch?v=FVf-GvUVm5U
   - https://www.youtube.com/watch?v=Y3z-eK1jczc
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/d9ba7d1a-204d-44a7-92b9-1aa12a132bbf)
+* PC1 > Desktop > IP Configuration 
+* Notice how the Link-Local Address is already established -- if you ping this from PC2 it should work. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/a7d3e53d-3bc7-421b-9b0c-4131a45bf5fc)
+* Next is to configure the router to handle IPv^6. 
+* `enable` > `conf t` > `ipv6 unicast-routing`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/9d7e7808-aeee-4da1-8e01-d66a3ae03525)
+* We are now going to create a link-local IPv6 address on the router g0/0 interface
+  - The address can be unique and short/easier to remember when manually done since it's significant locally. 
+* `enable` > `conf t`
+* `int g0/0` > `ipv6 address FE80::1 link-local` > `no shut`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/c8051f60-682b-41be-b4a3-fff91c4520bd)
+* Do the same for the g0/1 interface
+* Since link-local addresses are only locally significant, they don't need to identify one network from another
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/5b65055d-b936-459b-913a-a58d48ee2881)
+* You should be able to ping the router interface via the link-local address of FE80::1 from PC1
+* Link-local addresses are not routable, so PC0 cannot communicate with PC1 or PC2 even though it can communicate with the gateway. 
