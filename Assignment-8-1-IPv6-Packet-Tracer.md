@@ -32,16 +32,33 @@ Information on this page may be paraphrased or copied from Champlain College mat
 
 
 ## Unicast Configurations 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/5ccc9576-d6fc-49a4-a654-ccd3236b3b84)
+All of the PCs and the router interfaces have local-link addresses, but IPv6 unicast addresses have to be assigned so cross-network communication can occur. 
+* To do this, we will need two subnets
+* In Cisco Academy, the Global Unicast address is used for academic purposes is 2001:DB8 (this is the internet registry prefix) -- ISP would give the next part, in the academy it's often ACAD
+  - For this practice, we will use AAAA for "our company". 
+* So far we have 2001:DB8:AAAA -- Now we need the subnet of 000A, or A
+  - The Network Prefix is thus 2001:DB8:AAAA:000A
+    - Registry Prefix: 2001:DB8
+    - ISP Assigned Site Prefix: AAAA
+    - Subnet: 000A
+* `2001:DB8:AAAA:A::1` will be the shorthand address of the first host (router interface) on Subnet A
+  - The one is to signify the first host of the subnet, :: to signify padding zeros 
+    - Host ID/Interface ID: 0000:0000:0000:0001
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/5ccc9576-d6fc-49a4-a654-ccd3236b3b84)
+* Assigned the Router's g0/0 interface 2001:DB8:AAAA:A::1/64, and g0/1 interface 2001:DB8:AAAA:B:1/64 Unicast Addresses
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/6b4209ac-8a56-4d2e-b894-23aed6162477)
+* Now that the Router Interface has Unicast, the IPv6 addresses of the PCs can be automatically assigned. This is PC1. 
 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/a9096927-ddd2-4f96-a22f-51b49f06dc70)
+* This is PC2
 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/f4c6653a-4707-4d56-805a-eb785070edbf)
+* This is PC0
 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/d94ad90e-e002-468b-bf68-224bfb1e3556)
+* PC1 can now ping PC0 via IPv6 addresses
