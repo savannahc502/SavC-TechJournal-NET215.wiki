@@ -28,3 +28,20 @@ Information on this page may be paraphrased or copied from Champlain College mat
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/5b65055d-b936-459b-913a-a58d48ee2881)
 * You should be able to ping the router interface via the link-local address of FE80::1 from PC1
 * Link-local addresses are not routable, so PC0 cannot communicate with PC1 or PC2 even though it can communicate with the gateway. 
+* Note to self: Review Han's Notes on Unicasting https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/Assignment-4-1%3A-Interior-Routing-Protocol-Assignment#ripv2-and-ospf-research
+
+
+## Unicast Configurations 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/5ccc9576-d6fc-49a4-a654-ccd3236b3b84)
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/6b4209ac-8a56-4d2e-b894-23aed6162477)
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/a9096927-ddd2-4f96-a22f-51b49f06dc70)
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/f4c6653a-4707-4d56-805a-eb785070edbf)
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/d94ad90e-e002-468b-bf68-224bfb1e3556)
