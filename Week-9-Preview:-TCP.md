@@ -227,4 +227,7 @@ TCP Adaptive Retransmission works well for both when the delay remains constant 
   - Packet 9: The Client acknowledges this but is not ready to end
     - This is why the termination of a 4-way handshake in this instance
   - Packet 10: The Client acknowledges the ending of the handshake and sends a FIN flag
-  - Packet 11: The Server sends a final acknowledgment and the connection is terminated. 
+  - Packet 11: The Server sends a final acknowledgment and the connection is terminated.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/62d0b233-14ab-4471-b3a3-83e6f35276b3)
+ 
