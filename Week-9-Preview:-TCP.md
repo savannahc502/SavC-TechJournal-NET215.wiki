@@ -56,6 +56,10 @@ TCP Flags:
   - FIN: 111
 
 ### TCP Features to Focus on in NET-215:
+* Connection-Orientation: Establishing connections with the **3-way handshake** and session teardown
+* Sequencing: Keeping track of data in **both directions** of the TCP communication 
+* Reliability: **Acknowledging** the receipt of packets so that missing ones are detected and re-sent
+
 
 ## TCP 3-Way Handshake Video
 
