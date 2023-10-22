@@ -101,6 +101,40 @@ TCP requires each end of a connection to generate a `random 32-bit sequence numb
   - If an application attempts to establish a new TCP connection after a computer reboots: 
     - TCP chooses a new random number so TCP avoids replay problems -- sequence numbers on the new connection will differ from sequence numbers used on the old connection. 
 
+### TCP SEQ Numbers
+* SYN, SYN/ACK, FIN, and FIN/ACK are simple packets and will always increase the sequence number by `ONE`
+  - **_ACK packets do not consume a sequence number_**
+* However, every time a system sends a packet with data, it will increase the **_SEQ#_** by the number of **_BYTES_** it sent to the prior packet: 
+  - _**This allows for the packets to be placed in the correct order when received**_
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/4ab39cda-45a5-4936-b4a3-8e024d315044)
+* Imagine the starting sequence number is 500 and then sends data...
+  - This is one direction of the communication
+  - Sequence #'s increase based on Bytes
+
+### Visual Example of SEQ and ACK: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/00223678-dc0f-48f4-9fc7-70b83f3a694a)
+
+### Acknowledgment #'s
+* Ack #'s indicate what has been received so far
+* Simply, the initial SEQ# plus all of the Bytes received
+* Acknowledgements don't have to be sent for every packet received
+  - Like the example below, could receive three packets and then send an ACK
+* Example: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/94ef3095-88a3-4c4e-b8f0-166cf13cace6)
+* A system receives these three packets
+* The starting SEQ# was 500
+* It would send back the ACK# 3460
+  - 500 and 2960 = 3459
+    - A bit tricky, but 500 is considered byte 0
+  - It is expecting SEQ 3460 next!
+
+### SEQ and ACK - Sequencing/Retransmission
+* SEQ and ACK numbers can also indicate dropped or missing packets
+* If a system does not receive a proper ACK#, it can re-send (later in these notes) 
+
 ## TCP Sliding Windows Video
 
 ## TCP Window Scale Factor Video
