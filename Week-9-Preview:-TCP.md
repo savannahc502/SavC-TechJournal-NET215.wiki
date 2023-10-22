@@ -214,3 +214,17 @@ Adaptive Retransmission
 * Timers are calculated by the system/upper layer application or by using the TCP Timestamp OPTION
 
 TCP Adaptive Retransmission works well for both when the delay remains constant and when the delay starts to vary
+
+## Preview Quiz Notes
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/bc0fbced-9d7a-4af8-a972-11259ffb9830)
+* Red Box Indicates the 3-Way Handshake for Connection
+  - Packet 1: Client Syncornizing with the Server
+  - Packet 2: Server Acknowledges and Synchronizes with the Client
+  - Packet 3: Client Acknowledges and the Connection is Established
+* Orange Box Indicates the 3-Way Termination Sequence
+  - Packet 8: The Server acknowledges that it is ready to end the transmission and initiates the FIN flag 
+  - Packet 9: The Client acknowledges this but is not ready to end
+    - This is why the termination of a 4-way handshake in this instance
+  - Packet 10: The Client acknowledges the ending of the handshake and sends a FIN flag
+  - Packet 11: The Server sends a final acknowledgment and the connection is terminated. 
