@@ -135,7 +135,46 @@ TCP requires each end of a connection to generate a `random 32-bit sequence numb
 * SEQ and ACK numbers can also indicate dropped or missing packets
 * If a system does not receive a proper ACK#, it can re-send (later in these notes) 
 
+### SEQ Numbers in WireShark
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/81b30216-fa29-425f-a3ee-0badc9c2d286)
+* Right-click on packet stream > Protocol Preferences > Check "Relative Sequence Numbers"
+
 ## TCP Sliding Windows Video
+`Sliding Window Acknowledgement System`: This is the process TCP uses to deal with **_reliability and flow control_** 
+
+TCP Overview:
+- Assigns a unique consecutive sequence number based on bytes sent
+- The receiver uses the numbers to put data in the correct order
+- Can also be used to discard duplicate packets and identify missing ones
+
+TCP Uses Positive Acknowledgment with Retransmission (PAR): 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/c6a088de-ae73-4576-a214-0509a9796e0d)
+* Message 4 lost in transit
+* Using message id's (SEQ#'s in TCP)
+* Receiver is setting a Limit on messages it can receive with ACK
+* Sender using a timer
+
+Sequence numbers on their own are not enough
+* What happens when Device A sends all its packets? --> What if there is a flow control issue that requires B to take more time? 
+
+### TCP Window Size
+* The receiver can inform the sender of a "limit" to the number of bytes it can receive
+  - This field tells the sender how much data can be sent on the wire before an ACK is received
+* This is set in the 16bit "window" field in the TCP header, also known as the "TCP Receive Window" 
+* If the receiver is not able to process the data as fast as it arrives, 
+  - gradually the receive buffer will fill
+  - and it will reduce the TCP window size in its ACKS
+    - this will alert the sender to reduce the amount of data sent and/or allow the receiver time to clear the buffer
+  - `Known as a sliding window since the limit can grow and shrink over time.`
+
+### TCP Sliding Windows - Handshake
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/477d4487-b1eb-4b61-adf3-f117255b2f3f)
+* During the TCP 3-Way Handshake, client and the Server set their initial Window Size -- Server often smaller (it sends data), Client is larger (receives data)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/502231b5-0c27-4072-9013-50e257af013e)
+* As data is transferred, we can see the client adjust it's receive window
 
 ## TCP Window Scale Factor Video
 
