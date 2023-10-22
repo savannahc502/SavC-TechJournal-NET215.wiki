@@ -3,6 +3,7 @@ Information on this page may be paraphrased or copied from Champlain College mat
 *** 
 
 ## TCP Intro Video
+* TCP: Transport Control Protocol that occurs at OSI Transport Layer 4 
 
 ## TCP 3-Way Handshake Video
 
