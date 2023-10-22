@@ -56,6 +56,8 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 * [[Week 9 Preview: TCP]]
 
+## [[Week 9: TCP]]
+
 ***
 
 Useful Links:
