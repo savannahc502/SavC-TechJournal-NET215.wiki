@@ -174,8 +174,19 @@ Sequence numbers on their own are not enough
 * During the TCP 3-Way Handshake, client and the Server set their initial Window Size -- Server often smaller (it sends data), Client is larger (receives data)
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/502231b5-0c27-4072-9013-50e257af013e)
-* As data is transferred, we can see the client adjust it's receive window
+* As data is transferred, we can see the client adjust its receive window
+
+### TCP Zero Window:
+When a client advertises a zero for its window size:
+* This indicates that the TCP receive buffer is full can it can not receive any more data
+* It may have a stuck processor/busy with another task
+* When the client resumes digesting data, it will send a TCP Window Update packet. 
 
 ## TCP Window Scale Factor Video
+* On high-performance/reliable networks, 65,535 bytes between ACK's may be too low
+* A TCP Option (in the option part of the header) was introduced to allow exponential increase in Window size: `Window Scale Factor`
+  - This option is set in TCP Header during SYN headers of the Handshake
+    - Used for the rest of the session
+    - Window Scale is 2^x * 65,535, where x = scale factor (1-14)
 
 ## TCP Adaptive Retransmission Video
