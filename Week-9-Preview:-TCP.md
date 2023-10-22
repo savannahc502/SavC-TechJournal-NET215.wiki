@@ -184,9 +184,33 @@ When a client advertises a zero for its window size:
 
 ## TCP Window Scale Factor Video
 * On high-performance/reliable networks, 65,535 bytes between ACK's may be too low
-* A TCP Option (in the option part of the header) was introduced to allow exponential increase in Window size: `Window Scale Factor`
+* A TCP Option (in the options part of the header) was introduced to allow an exponential increase in Window size: `Window Scale Factor`
   - This option is set in TCP Header during SYN headers of the Handshake
     - Used for the rest of the session
     - Window Scale is 2^x * 65,535, where x = scale factor (1-14)
 
 ## TCP Adaptive Retransmission Video
+
+### Flow Control Challenges: Congestion
+Congestion Results in Delay
+* If congestion persists, the device will run out of memory and begin discarding packets
+* Retransmission can be used to recover lost packets, but retransmission sends more packets into the network
+  - If the situation persists, the network can become unusable
+* TCP attempts to avoid congestion collapse by monitoring the network and reacting quickly once congestion starts through `Sliding Window and Retransmission Optimizations`
+
+### Adaptive Retransmission
+* TCP chose to make TCP's retransmission adaptive to avoid the issues that arise with a fixed timeout
+
+TCP Estimated Round Trip Time
+* As it sends data packets and receives ACKs, TCP generates a sequence of round-trip estimates
+* It uses a statistical function to produce an **_exponential weighted moving average of RTT_** and an estimate of variance
+  - Weights the most recent transmissions more heavily to adapt to changing network conditions
+* Using a weighted average helps TCP reset the retransmission timer
+
+Adaptive Retransmission
+* TCP estimates round-trip delay for each active connection by measuring the time needed to receive a response and records the time at which the message was sent
+  - When a response arrives
+    - TCP subtracts the time the message was sent from the current time to produce a new estimate of the round-trip delay for that connection
+* Timers are calculated by the system/upper layer application or by using the TCP Timestamp OPTION
+
+TCP Adaptive Retransmission works well for both when the delay remains constant and when the delay starts to vary
