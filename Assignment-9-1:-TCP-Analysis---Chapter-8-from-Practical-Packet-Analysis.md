@@ -1,3 +1,5 @@
+Information on this page may be paraphrased or copied from Champlain College materials and other Textbooks. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
 TCP Analysis - Chapter 8 from Practical Packet Analysis, 3rd Edition, Chris Sanders and Assignment Questions Notes
 ***
 
@@ -33,6 +35,23 @@ TCP Analysis - Chapter 8 from Practical Packet Analysis, 3rd Edition, Chris Sand
 
 # TCP Three-Way Handshake
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/072d6cff-9979-4830-b2ef-e033c53277f5)
+> All TCP communication requires the connection to be established first with a _handshake_ between the client and server so that proper ports are established and confirmed.  
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/7b03d07d-2a87-466a-a13d-6503ec885d53)
+* Look at the highlights and notice the patterns of the SYN/ACK Numbers
+  - To Turn Off Relative Wireshark Sequence Numbers (when it's simple integers), "choose Edit ▶ Preferences, expand the Protocols heading, and choose TCP. In the window, uncheck the box next to Relative Sequence Numbers and click OK." This will give the actual sequence numbers. 
+
 # TCP Teardown
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/7b05e246-93b0-4dc8-9e60-b8137b59756b)
 
 # TCP Resets
+In an ideal world, every connection would end gracefully with a TCP tear-down. In reality, connections often end abruptly. For example, a host may be misconfigured, or a potential attacker may perform a port scan. In these cases, when a packet is sent to a device that is not willing to accept it, `a TCP packet with the RST flag set may be sent`. `The RST flag` is used to indicate that a connection was closed abruptly or to refuse a connection attempt.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/a101ee04-bb62-4ed5-9379-847617889d7f)
+* What packet # is initiating the teardown of the connection from the client to the server?: 15
+* What packet # is initiating the teardown of the connection from the server to the client: 14
+* What packet # has an SYN request to the server that is not using port 80?: 17
+* What service/system port is the client trying to connect to with that SYN?: 636
+* What ephemeral port is used in that session?: 36658
+* No SYN/ACK is returned from the server for that session. Instead, the `RST` and ACK flags are set.
