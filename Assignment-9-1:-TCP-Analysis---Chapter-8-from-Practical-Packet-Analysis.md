@@ -1,4 +1,4 @@
-TCP Analysis - Chapter 8 from Practical Packet Analysis, 3rd Edition, Chris Sanders
+TCP Analysis - Chapter 8 from Practical Packet Analysis, 3rd Edition, Chris Sanders and Assignment Questions Notes
 ***
 
 # TCP Packet Structure
