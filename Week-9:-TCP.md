@@ -24,8 +24,6 @@ Based on the Sequence and Ack #'s found in the FIN/ACK packets you included in y
 
 # Lab 9-2: TCP Sequence Numbers Table
 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/ac1a6475-9b0c-4e50-82e1-bc6c545310a8)
-
 | --- | SRC IP | DST IP | SRC Port | DST Port | SEQ # | ACK # | Data Length | 
 | --- | ------ | ------ | -------- | -------- | ----- | ----- | ----------- | 
 | SYN | 216.93.147.23 | 66.211.183.135 | 4181 | 80 | 330 | - | 0 | 
