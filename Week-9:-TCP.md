@@ -21,3 +21,7 @@ Based on the Sequence and Ack #'s found in the FIN/ACK packets you included in y
   - Both increase by 1 Byte when you do the typical calculations – however, this is a “phantom byte.” Acknowledge packets increase the sequence number by one even when data is not sent.
   - (4085806590 - 4085806591) = 1
   - (1104802490 - 1104802491) = 1
+
+# Lab 9-2: TCP Sequence Numbers Table
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/ac1a6475-9b0c-4e50-82e1-bc6c545310a8)
