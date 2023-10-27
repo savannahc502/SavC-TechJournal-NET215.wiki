@@ -22,6 +22,14 @@ Based on the Sequence and Ack #'s found in the FIN/ACK packets you included in y
   - (4085806590 - 4085806591) = 1
   - (1104802490 - 1104802491) = 1
 
+CORRECTION:
+
+Based on the Sequence and Ack #'s found in the FIN/ACK packets you included in your screenshot:
+How many bytes were sent from browser to server?  Server to browser?
+* Browser to Server: 4085806590
+* Server to Browser: 4085806591
+
+
 # Lab 9-2: TCP Sequence Numbers Table
 
 | --- | SRC IP | DST IP | SRC Port | DST Port | SEQ # | ACK # | Data Length | 
