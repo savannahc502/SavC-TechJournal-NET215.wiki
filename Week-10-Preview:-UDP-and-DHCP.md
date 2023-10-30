@@ -148,4 +148,24 @@ _**The Request Packet**_
 
 
 ## UDP and DHCP Intro 
+`DHCP: Dynamic Host Protocol`
+* Used to dynamically (automatically) assign IP addresses to a host nad includes additional network configurations
+  - A DHCP server runs a service to assign and track IP addresses on a given network(s)
 
+### DHCP and its UDP Port Numbers
+The DHCP employs a connectionless service model using the User Datagram Protocol (UDP) 
+* It is implemented with two UDP port numbers for its operations which are the same for the older, similar BOOTP protocol 
+  - UDP port 67: destination port of a server
+  - UDP port 68: used by the client contacting the DHCP server
+    - Therefore, UDP does not use an ephemeral port
+
+### DHCP has Two Operation Phases: Initialization and Renewal 
+* Initialization is the DORA process (important for redundancy, confirmation/reliability, and protecting against spoofing) 
+* Renewal: Process for the client to request continued use (renewal) of its lease
+  - Default renewal time value is 50% of the lease period
+  - Client generates DHCPREQUEST messages as unicasts to the server that holds the lease
+* `Rebinding`: If the client does not hear back from the original DHCP server, it will broadcast a request (rebind) to see if another DHCP server will let it use the same IP 
+  - Defaults to 87.5% of the lease period
+  - Client sends the DHCPREQUEST messages as broadcasts from any DHCP server once the rebinding time is reached after lease expiration. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/7bc24eda-2a40-4504-80b9-ff1fc552fca9)
