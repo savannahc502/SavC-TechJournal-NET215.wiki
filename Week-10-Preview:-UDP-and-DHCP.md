@@ -84,7 +84,68 @@ Previous Notes:
 * [SYS 255 Class Notes on DHCP](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-DHCP-Notes-9-19-23)
 * [More SYS 255 DHCP Notes](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/DHCP-Notes)
 
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/16f3db2b-00cc-4928-8652-5ee70b31311c)
+
+### DORA Process of DHCP Initialization 
+
+**_The Discover Packet_**
+* Client = no IP address, no known network
+  - Clients sends out a packet with the Destination MAC of `FF:FF:FF:FF:FF:FF (global layer 2 broadcast)` and the Destination IP of `255.255.255.255 (global layer 3 broadcast)`
+  - Clients sends out the source MAC address, and the default Source IP 0.0.0.0
+  - UDP 68 to 67
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/d99c6b4e-80f6-498d-a56d-0be6151e53fb)
+
+**_The Offer Packet_**
+* The client does not have an IP address, so the server sends this packet using the MAC address from ARP. However, the proposed IP address for the client will be included in the destination of the IP header. 
+  - Other important information is included in the options section, like the IP address and mask, default router, DNS server, IP of DHCP, and more if necessary 
+  - The UDP port is 67 to 68
+
+_**The Request Packet**_
+* Client asking for the IP address -- still using broadcasting addresses and the 0.0.0.0 IP address because the obtaining of the IP is not yet complete
+  - However, the DHCP identifier will be present now in options
+
+**_The Acknowledge Packet_**
+* DHCP sends the requested IP address to the client, stores the records in its database
+* Proper IP addresses are set in the headers
+
+### DHCP Leases 
+* Depends on how frequently the clients join and leave the subnet (ie cafeteria vs. lab machines) 
+
 ## DHCP Header Video
 
-## DHCO Intro Video
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/f747b329-33f7-465b-9f4b-5ef89ee33742)
+* OpCode: indicates whether the packet is a request or a reply
+* Hardware Type: type of hardware address
+* Hardware length: length of hardware address
+* Hops: Used by relay agents to assist in finding a DHCP server
+* Transaction ID: a random number to pair between DHCP requests and responses
+* Seconds Elapsed: seconds since the client first requested an address from the DHCP server
+* Flags: the types of traffic the DHCP client can accept (unicast, broadcast, etc.) 
+* Client IP address: the client's IP address 
+* Your IP address: The IP address offered by the DHCP server
+* Server IP address: DHCP address
+* Gateway IP address
+* Client Hardware address (MAC) 
+* Server host name (optional) 
+* Boot file (optional) 
+* Options 
+
+### DHCP Options
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/7ea8d10c-65e5-40e9-9ccd-c069ca37ab9b)
+* Many options for DHCP headers, however only the Message Type Option is required (option 53), of which there are eight choices above. (This is bc OpCode isn't enough to differentiate DORA). 
+
+### Important DHCP Notes: 
+* DHCP is an upper layer protocol (not layer 2 or 3) 
+* The addresses in DHCP are for DHCP operations and distinct fields from Layer 2 and Layer 3 addresses in packet 
+
+### DHPC Relay
+* Remember -- configured clients have no IP configuration
+* Broadcasts are Layer 2 only though -- so, Layer 3 devices (routers, servers) can be configured as DHCP relays to pick up broadcasts and forward to the DHCP server 
+  - Can be used to connect DHCP request from one network to another 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/2a5c76bc-b6fe-4d31-bab4-2487a495fa7d)
+
+
+## UDP and DHCP Intro 
 
