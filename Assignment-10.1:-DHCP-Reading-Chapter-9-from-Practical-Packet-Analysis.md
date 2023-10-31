@@ -59,7 +59,7 @@ Full List of DHCP Options: http://www.iana.org/assignments/bootp-dhcp-parameters
 
 ***
 
-_**DHCP Version 6 (DHCPv6)**_
+# DHCP Version 6 (DHCPv6)
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/036bc67f-3b49-46d0-b6aa-0a8ee59006c9)
 * DHCPv6 was made to accommodate IPv6 addressing 
