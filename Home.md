@@ -63,7 +63,7 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 * [[Week 10 Preview: UDP and DHCP]]
 
 ## [[Week 10: UDP and DHCP]]
-* [[Assignment 10.1: DHCP Reading]]
+* [[Assignment 10.1: DHCP Reading Chapter 9 from Practical Packet Analysis]]
 
 ***
 
