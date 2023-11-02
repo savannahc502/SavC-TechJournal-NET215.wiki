@@ -69,8 +69,44 @@ Overview:
 * DNS is a Request/Response Protocol 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/a0f184ca-e052-497a-bc81-8ee53549a91a)
-
+* Root DNS Servers: The 'Top' of the hierarchy, the authoritative name servers that server the DNS root zone
+  * Configured as 12 named authorities, but in physical form, this is hundreds of servers
+  * Keeps track of the location of TLD Servers 
+* Top-Level Domain Server: Responsible for domains like .com, .net, .org, .gov and so on
+* Authoritative Name Servers: The servers that actually provide the answer for a query about a specific name in a zone/domain
+  - Ex: The IP addresses for google.com hosts can be answered by the ANSs for the google.com domain. 
 
 # DNS Records Resolution Video
+Authoritative Name Servers contain 'records' for the domains they are responsible for
+* Resource Records(RR): Contain the name-resolution information. This includes: 
+  * Name (Fully-qualified Domain Name (FQDN))
+  * Type (The type of record)
+  * TTL 
+  * Value (What the FQDN resolves to -- either an IP or other FQDN) 
+
+Common Record Types
+* Type A: hostname-to-IP address mapping
+  * Type AAAA: IPv6 hostname-to-IP address mapping
+* Type NS: Name is the domain (champlain.edu), and the value is the hostname of the authoritative name server). Can be used as a routing function for queries. 
+* Type CNAME: Name is the alias name (www.champlain.edu), value is the canonical name (servereast.backup2.amazoneast.com). 
+* Type MX: Provides name of the mail server associated with a given domain name 
+
+***
+
+DNS has two methods of resolution: `Iterative and Recursive`
+
+_**Iterative Resolution:**_ 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/2efb6cee-59a6-4811-acc1-c9a979d8c554)
+
+**_Recursive Resolution:_** 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/97c8028e-6d6c-423e-a86d-dd08fd4a87f4)
+* Not all servers support recursion. Typically, local DNS servers will support recursion only for clients on its local network. 
+
+Open Resolvers and Amplification Attacks: 
+* If a DNS Server Supports Recursion to the outside world, it si known as Open Resolver
+  - This can be used is DDoS attacks
+  - DNS uses UDP, so source address of requests can be spoofed. The spoofed requests use a victims IP address, all answers are sent to the victim from the attacker. 
 
 # DNS Headers Video
