@@ -110,3 +110,28 @@ Open Resolvers and Amplification Attacks:
   - DNS uses UDP, so source address of requests can be spoofed. The spoofed requests use a victims IP address, all answers are sent to the victim from the attacker. 
 
 # DNS Headers Video
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/bee11511-3536-4efd-8d41-4a6c9d5f4e73)
+* Identifier (ID Number): Associates DNS Queries and Responses 
+* Flags and Codes
+  - QR: Query or Response
+  - AA: Are the answers from the 'Authoritative Server' for that domain
+  - AD: The Client prefers recursion
+  - RD: Server supports recursion
+
+WireShark Example:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/0dc3b5f6-dea5-4f16-b4af-672b37542ad5)
+1. Using UDP Port 53
+2. Standard Query: Recursion Desired
+3. Asking one question: What is the A record (Type A) of wireshark.org? 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/4279cac7-f348-4fe0-a711-de7b1b2fe85b)
+1. DNS ID # --> Matches Query
+2. Query Response
+   - Recursion was desired and available
+   - Not the Authoritative Name Server
+3. An Answer to the Question
+
+_**DNS Caching**_ is done via TTL value in the packets. It is the number of seconds that a record should be stored. 
+* The TTL tells the recursive server or local resolver how long it should keep said record in its cahce
