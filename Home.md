@@ -66,6 +66,9 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 * [[Assignment 10.1: DHCP Reading Chapter 9 from Practical Packet Analysis]]
 * [[Week 11 Preview: DNS and VLANS]]
 
+## [[Week 11: DNS and VLANS]] 
+* [[Week 12 Preview: HTTP and URLs]]
+
 ***
 
 Useful Links:
