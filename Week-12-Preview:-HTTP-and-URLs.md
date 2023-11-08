@@ -19,6 +19,7 @@ In TCP, you need the IP address of the server computer and the TCP port number a
   - No IP address > hostnames instead can be converted into IP addresses through the Domain Name Service ([DNS](https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-11-Preview%3A-DNS-and-VLANS#dns-intro-video)) 
 * http://www.netscape.com/index.html
   - When the port is missing from an HTTP URL, client assumes default of the web server is 80. 
+  - When the port is missing from an HTTPS URL, client assumes default of the web server is 443. 
 
 _**Web Resources**_: 
 * `A web resource is the source of web content, either static or dynamic.` 
