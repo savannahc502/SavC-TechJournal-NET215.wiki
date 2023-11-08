@@ -33,22 +33,22 @@
   * Enter the code for any TLD (Top-Level-Domain) (e.g. edu) with a period after the code (for example, "com." or "edu.") > That will give you the TLD servers for that TLD
 > The example above shows this with the TLD of rugby
 
-
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/bd222d64-d0db-45ee-854a-e6bde1d966b1)
+***
 
 _**MX Records**_
 * MX Records are the Resource records that provide the hostname of the mail servers for a domain. 
   * Whatever comes after the @, has to ultimately resolve to an IP address of a mail server
   * `set type=mx`
 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/1ae845c4-c04f-4dda-b61c-a0c2ce5689ae)
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/bd222d64-d0db-45ee-854a-e6bde1d966b1)
 
 **_Querying Specific DNS Servers_**
 * It is possible to use nslookup to query DNS servers other than your local one
   * Type "server 8.8.8.8"  (no ='s sign") > this will allow you to query Google's Public DNS
     * Try some resolutions, and you should see that 8.8.8.8 is the responding server
 
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/ebbcf49e-2edb-4250-943a-1cbd88737ff0)
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/1ae845c4-c04f-4dda-b61c-a0c2ce5689ae)
+
 
 _**Using "Quad 9" DNS**_
 * Quad9 is a free, public, recursive DNS server that blocks against known malicious domains
@@ -56,3 +56,5 @@ _**Using "Quad 9" DNS**_
 * Malicious domains are continually updated based on malware analysis, compromised web servers, phishing and malware download sites...
 * Use nslookup and set your query to use the 9.9.9.9 server
 * Now, try and resolve isitblocked.org again - it should come back as "Non-Existent
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/ebbcf49e-2edb-4250-943a-1cbd88737ff0)
