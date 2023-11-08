@@ -39,6 +39,7 @@ _**MX Records**_
 * MX Records are the Resource records that provide the hostname of the mail servers for a domain. 
   * Whatever comes after the @, has to ultimately resolve to an IP address of a mail server
   * `set type=mx`
+  * `Don’t forget the trailing period`
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/bd222d64-d0db-45ee-854a-e6bde1d966b1)
 
