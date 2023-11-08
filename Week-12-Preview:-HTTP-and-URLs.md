@@ -25,6 +25,47 @@ _**Web Resources**_:
 * Static file on the web server's filesystem. These files can contain anything:
   - Text Files, HTML Files, Microsoft Word Files, Adobe Acrobat Files, JPEG Image Files, AVI Movie Files, or any other format. 
 * Dynamic content resources can generate content. 
-  - Content based on identity, time of day, live image from a camera, trade stocks, search real estate databases, online stores. 
+  - Content-based on identity, time of day, live image from a camera, trade stocks, search real estate databases, and online stores. 
 
 # URLs Video
+
+_**URIs**_
+* Each web server resource has a unique name, so clients can point out what resources they are interested in. `The server resource name is called a uniform resource identifier, or URI`
+
+_**URLs**_
+* `The uniform resource locator (URL) is the most common form of URI`
+* URLs describe the **_specific location_** of a resource on a **_particular server_**
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/ab7ac119-528c-41ad-b42f-5f748ba791f7)
+
+_**The Three Parts of a URL**_
+1. Scheme: describes the protocol used to access the resource. This is usually the HTTP protocol (http://)
+2. THe second part gives the server's internet address (www.google.com)
+3. The rest names a resource on the web server (/drive/folders...)
+
+_**Absolute and Relative Paths**_
+* **Absolute Paths** always include the domain name of the website, including http://www
+  - http://www.mysite.com
+  - http://www.mysite.com/graphics/image.png
+* Relative Paths only point to a file or a file path
+  - index.html
+  - /graphics/image.png
+
+_**Relative Paths**_
+* When a user clicks a relative path, the browser takes them to that location on the current site
+  - Because of this, you can only use relative paths when linking pages or files within your site, and you must you absolute paths if you're linking to a location on another website. 
+
+_**Understanding "Web Roots"**_
+* Paths in URLs are not the same as full file system paths on the server
+  - They start at the "web root" directory
+* Web Root Directory
+  - The folder which web server software use to publish web resources
+  - For example, in Apache on Linux it is often /var/www/html
+  - In IIS for Windows it is often c:\InetPub
+
+Example:
+* URL: http://test.com/cncs/cyber.html
+  - cncs is a folder
+  - cyber.html is the file (resource)
+  - On an Apache server, cyber.html could be found in /var//www/html
+  - On an IIS Server, cyber.html could be found in c:\InetPub\cncs\cyber.htm
