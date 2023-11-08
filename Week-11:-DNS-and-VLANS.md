@@ -55,6 +55,9 @@ _**Using "Quad 9" DNS**_
 * Quad9 is a free, public, recursive DNS server that blocks against known malicious domains
 * Run through a non-profit and no personal information is collected
 * Malicious domains are continually updated based on malware analysis, compromised web servers, phishing and malware download sites...
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/b39ebf41-3b8b-4fc8-afc8-4f8aa6006042)
+
 * Use nslookup and set your query to use the 9.9.9.9 server
 * Now, try and resolve isitblocked.org again - it should come back as "Non-Existent
 
