@@ -62,3 +62,6 @@ _**Using "Quad 9" DNS**_
 * Now, try and resolve isitblocked.org again - it should come back as "Non-Existent
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/ebbcf49e-2edb-4250-943a-1cbd88737ff0)
+
+
+# LAB 11-3: VLANS in Packet Tracer
