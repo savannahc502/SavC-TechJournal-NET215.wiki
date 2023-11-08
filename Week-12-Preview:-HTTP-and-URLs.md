@@ -70,3 +70,15 @@ Example:
   - cyber.html is the file (resource)
   - On an Apache server, cyber.html could be found in /var//www/html
   - On an IIS Server, cyber.html could be found in c:\InetPub\cncs\cyber.htm
+
+***
+
+# Week 12 Preview Quiz Notes 
+* HTTP relies on TCP/IP for reliable, connection-oriented transmission
+* The domain name system is used in TCP/IP protocols to resolve domain names -- this means that DNS servers can translate the domain name [www.npr.org ](http://www.npr.org/)Links to an external site. to the IP address it belongs to. Additionally, the port number of the web server is assumed to be 80 for HTTP and 443 for HTTPS, so the browser will assume https://www.npr.org:443/
+* https://www.champlain.edu/academics/undergraduate-academics/majors-and-concentrations/computer-networking-and-cybersecurity
+  - https:// = Scheme
+  - www.champlain.edu = Server Address
+  - /academics/undergraduate-academics/majors-and-concentrations/computer-networking-and-cybersecurity = Web Resource
+* Paths that include the domain name of a site are paths.
+* Paths that only point to a file or a file path are paths
