@@ -139,9 +139,9 @@ name clubs
 ```
 
 ***
-![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/988805a2-a6fc-47e8-b178-3fddef1c5c06)
-* Set 0/1 to faculty and 0/2 to student and connect accordingly 
-```
-interface FastEthernet0/1
-switchport trunk allowed remove 1005...
-```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/521be278-2ed7-47b2-97ea-ad578ce07617)
+* Check for trunk ports and all VLANs selected on the fast ethernet connections for the PCs on the Switch 
+* Configure the switch port on Central Switch that is connected to Foster as a trunk port
+* Finally, add the proper IP configuration to the Foster student and faculty PC's
+* Foster PC's should now be able to ping other PC's on the same VLAN
