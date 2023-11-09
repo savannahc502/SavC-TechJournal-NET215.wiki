@@ -65,3 +65,17 @@ _**Using "Quad 9" DNS**_
 
 
 # LAB 11-3: VLANS in Packet Tracer
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/fab45ae1-8fdf-4c22-8be3-f2bbb918c158)
+* Given a starter packet tracer file > In this scenario, the VLANS are for physically distinct units that are separated and housed in various office areas within an organization. 3 VLANs are already created with nodes addressed.
+
+_**Continuing the Configuration**_: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/4e630b2b-dba8-424e-b414-fef1b730282b)
+* Configuring the VLAN 30 on the Central Switch via the GUI Config Tab. The equivalent IOS commands: 
+```
+enable
+configure terminal
+vlan 30
+name Admin
+```
