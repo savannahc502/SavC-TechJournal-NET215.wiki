@@ -79,3 +79,26 @@ configure terminal
 vlan 30
 name Admin
 ```
+
+***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/d949f0b8-e1d0-4934-8525-d7a0b6bb4441)
+* Configuring the VLAN 30 Admin on FA0/15 port 
+```
+end
+from Switch(config) > interface FastEthernet0/15
+switchport mode access
+switchport access vlan 30
+```
+
+***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/6c8d7fbc-d1a2-4df3-93b3-158e587bf4a6)
+* Use a crossover cable and connect from Admin port 24 to Central switch port 15 (the one we just configured) 
+
+***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/1a04ace1-d57e-413b-86b1-ffec91ca34c5)
+* Add two PCs > Configure their gateway address,  IP addresses, and netmask based on the data in the upper left corner > Careful, the netmask is not 255.255.255.0 > Connect the PC's to the Admin switch
+* Use ping to check connectivity within vlans and between vlans > Nodes in the same vlan should be able to communicate with each other > Nodes on different vlans should not.
+  - Default gateway for Admin is 216.93.140.193? 
