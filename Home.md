@@ -70,7 +70,7 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 * [[Week 12 Preview: HTTP and URLs]]
 
 ## [[Week 12: HTTP Intro]]
-* [[Week 13/14 Preview: HTTP]]
+* [[Week 13 and 14 Preview: HTTP]]
 
 ***
 
