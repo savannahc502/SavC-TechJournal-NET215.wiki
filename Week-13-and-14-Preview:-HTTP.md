@@ -41,3 +41,87 @@ HTTP Message
 
 # HTTP Status Codes Video
 
+HTTP Start Lines
+* For requests, this is the _**method**_ we will use to send data to the server
+  - Mostly applies when we're sending data to a site
+    - Translation: If we're not sending form data, we use GET
+  - GET: Sends data within the message URL
+  - POST: Sends data within the body of the message 
+* Post messages are slightly more secure:
+  - GET can be cached, POST messages are not
+  - GET remains in the browser history, POST does not
+  - GET has length restrictions, POST does not 
+
+
+For Response Messeges, HTTP Start Lines will include the status code indicating the result of our request. See the table below: 
+
+| Status Code | Category | 
+| ----------- | -------- | 
+| 1XX | Informational | 
+| 2XX | Successful | 
+| 3XX | Redirection | 
+| 4XX | Client Server | 
+| 5XX | Server Error |
+
+Important Specific Reponse Status Codes:
+* 200: Request Successful
+* 301: Site has moved (often for switch to HTTPS)
+* 304: Page not modified since last request
+* 400: Malformed request from client
+* 401: Client not authorized to view page
+* 403: Client forbidden from viewing page
+* 404: Page not found on server
+* 500: Internal error on server 
+
+# HTTP GET vs. Post Video
+
+Basic Layers of HTTP Messages:
+1. Start Line
+   - Request: Method such as GET, Head...
+   - Response: Status Code
+2. Headers
+3. Body
+   - Typically Response Only
+   - POST is a request that uses the body
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/0aa4953a-a466-46fa-a53a-fa2d16833e47)
+ 
+WebForms: 
+* A webform, web form or HTML form on a web page allows a user to enter data that is:
+  - Proccessed by a script in the browser (client-side)
+  - Or sent to a server for processing (server-side)
+* Forms are enclosed in the HTML <form> tag
+  - This tag specifies the communication endpoint the data entered into the form should be submitted to
+  - and the method of submitting the data, GET and POST
+
+Sample Form:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/0ef467ae-60b7-45c3-95a2-5b4a8be84381)
+
+GETs and POSTs 
+* GET: sends form data to the server in the URL
+  - Passes them as key/value Paris following in the "Query String" (after the ?)
+  - For example:
+    - GET test/demo_form.asp**?first_name=adam&last_name=goldstein** HTTP/1.1 Host:demo-site.com
+* POST: sends the data in the **body** of the request
+  - For example:
+    - POST /test/demo_form.asp HTTP/1.1 > Host:demo-stie.com > **first_name=adam&last_name=goldstein**
+
+The Impact of Using the Different Methods:
+* GET:
+  - GET requests can be cached 
+  - GET requests remain in the browser history
+  - GET requests can be bookmarked
+  - GET requests should never be used when dealing with sensitive data
+  - GET requests have length restrictions 
+* POST
+  - POST requests are never cached 
+  - POST requests do not remain in the browser history
+  - POST requests cannot be bookmarked 
+  - POST requests have no restrictions on data length 
+    - Typically better for HTML forms
+
+Useful Comparison Table:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/27bc3c36-e63e-48d6-b2f2-986aa21fdd42)
+
