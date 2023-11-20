@@ -11,3 +11,10 @@ Using Telnet:
 
 NOTE: Both will close after a short while, so you have to type fast!
 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/26cead2d-e852-4c60-bfd0-bc81acc63654)
+* GET /test.html HTTP/1.1 
+* Host:jasonoreeves.com
+
+***
+
