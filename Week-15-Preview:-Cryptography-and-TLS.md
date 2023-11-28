@@ -40,13 +40,15 @@ Public keys are often shared using digital certificates that identify a user or 
 ***
 
 # Transport Layer Security (TLS) 
-TLS is a cryptographic protocol designed to secure network traffic done on layer 6 (though debate on the layer). 
+TLS is a cryptographic protocol designed to secure network traffic done on layer 6 (though debate on the layer). HTTPS relies on this protocol to establish secure communications. 
 - **_Relies on both symmetric and asymmetric encryption_**
   - Uses asymmetric encryption to exchange a symmetric key
   - Uses symmetric encryption to encrypt the rest of the communication 
+- Typically uses TCP transport layer protocol 
 
 TLS Steps: 
 1. Client and Server go through the usual 3-way handshake (SYN, SYN-ACK, ACK)
+  - In an https session, after the 3-way handshake, the first few packets are in plaintext as the symmetric key has not been exchanged yet 
 2. Client sends a Client Hello message containing the TLS version, the session ID, and a random number to use for symmetric key encryption later
 3. Server responds with a Server Hello message containing the TLS version, and a second random number for symmetric key encryption later. 
 4. Server sends a digital certificate with its public key
