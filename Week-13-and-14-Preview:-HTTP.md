@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+***
+
 # HTTP Messages Video
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/9dcef12f-3165-4278-a7c8-644ca745278e)
