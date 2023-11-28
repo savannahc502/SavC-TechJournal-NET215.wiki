@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+***
+
 # VLAN Intro Video
 A VLAN is: A group of devices on one or more LANs that are configured to communicate as if they were attached to the same wire, when instead they are located on a number of different segments. Because VLANs are based on logical instead of physical connections, they are extremely flexible. 
 
