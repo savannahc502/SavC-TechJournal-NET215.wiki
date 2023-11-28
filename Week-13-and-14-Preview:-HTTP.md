@@ -121,6 +121,30 @@ The Impact of Using the Different Methods:
   - POST requests have no restrictions on data length 
     - Typically better for HTML forms
 
+```
+HTML Form from the other slide…
+<html>
+<body>
+	<form action="welcome_get.php" method="get">
+	    Name: <input type="text" name="name"><br>
+	    E-mail: <input type="text" name="email"><br>
+	    <input type="submit">
+	</form>
+ </body>
+</html>
+Upon submit: 
+	GET welcome_get.php?name=adam&email=ag@test.com HTTP/1.1
+
+PHP Script “welcome_get.php”
+<html>
+<body>
+Welcome <?php echo $_GET["name"]; ?><br>
+Your email address is: <?php echo $_GET["email"]; ?>
+</body>
+</html>
+
+```
+
 Useful Comparison Table:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-NET215/assets/113316987/27bc3c36-e63e-48d6-b2f2-986aa21fdd42)
