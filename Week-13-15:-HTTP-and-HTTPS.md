@@ -40,6 +40,8 @@ WireShark Capturing 3XX Errors:
 
 The one 3XX error code I found was a 301 Moved Permanetly error when I attempted to access http://www.burlingtoncityarts.org, which the response states in the “location” section is actually an https address now.
 
+***
+
 # Lab 14-3: HTTP GET and POST Review
 
 Notes from the review: 
