@@ -26,6 +26,7 @@ name=adam&email=adam%40test.com
 ```
 * When the request for the name and color is filled, the request line would look like: `GET /welcome_get.php?fname=Mary&color=blue HTTP/1.1`
 
+***
 
 This looks different if it is a POST request. For example, 
 ```
