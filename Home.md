@@ -75,8 +75,6 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 ## [[Week 13-15: HTTP and HTTPS]]
 
 * [[Assignment 14-1: HTTP Response Codes]]
-* [[Lab 14-1: HTTP Status Code]]
-* [[Lab 14-3: HTTP GET and POST Review]]
 * [[Week 15 Preview: Cryptography and TLS]]
 * [[Assignment 15-1: HTTP(s) TLS]]
 
