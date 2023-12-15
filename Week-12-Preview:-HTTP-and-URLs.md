@@ -45,8 +45,8 @@ _**URLs**_
 
 _**The Three Parts of a URL**_
 1. Scheme: describes the protocol used to access the resource. This is usually the HTTP protocol (http://)
-2. THe second part gives the server's internet address (www.google.com)
-3. The rest names a resource on the web server (/drive/folders...)
+2. Hostname: The second part gives the server's internet address (www.google.com)
+3. Resource Path: The rest names a resource on the web server (/drive/folders...)
 
 _**Absolute and Relative Paths**_
 * **Absolute Paths** always include the domain name of the website, including http://www
