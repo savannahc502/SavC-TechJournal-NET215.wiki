@@ -100,7 +100,7 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 [[Week 11 Preview: DNS and VLANS]]
 
-[[Lab 10.: UDP Traffic Capture]]
+[[Lab 10.1: UDP Traffic Capture]]
 
 [[Lab 10.2: DHCP Decode]]
 
