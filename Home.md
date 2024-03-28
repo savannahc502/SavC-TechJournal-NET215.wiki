@@ -34,14 +34,19 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 
 ***
-## [[Week 4: Layer 3 IP Addressing and Headers]]
+# Week 4: Layer 3 IP Addressing and Headers
 
-* [[Week 4: Research on RIPv2 vs. OSPF]]
+[[Week 4: Research on RIPv2 vs. OSPF]]
 
-* [[Week 5 Preview: Subnet Masks and IP Intro]]
+[[Week 5 Preview: Subnet Masks and IP Intro]]
 
+[[Lab 4.1: IP/ICMP Lab]]
 
+[[Lab 4.2: Packet Tracer, Single Router Lab]]
 
+[[Lab 4.3: Packet Tracer, 2 Router Lab]]
+
+***
 ## [[Week 5: IP Addressing and Quiz 1]]
 
 * [[Week 6 Preview: Subnetting and VLSM]]
