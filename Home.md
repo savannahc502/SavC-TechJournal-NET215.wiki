@@ -47,12 +47,13 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 4.3: Packet Tracer, 2 Router Lab]]
 
 ***
-## [[Week 5: IP Addressing and Quiz 1]]
+# Week 5: IP Addressing and Quiz 1
 
-* [[Week 6 Preview: Subnetting and VLSM]]
+[[Week 6 Preview: Subnetting and VLSM]]
 
+[[Lab 5.1: Subnetting Worksheet]]
 
-
+***
 ## [[Week 6: Subnetting and VLSM]]
 
 * [[Assignment 6.1: Subnetting Enterprise]]
