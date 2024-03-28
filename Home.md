@@ -105,9 +105,17 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 10.2: DHCP Decode]]
 
 ***
-## [[Week 11: DNS and VLANS]] 
-* [[Week 12 Preview: HTTP and URLs]]
+# Week 11: DNS and VLANS 
 
+[[Week 12 Preview: HTTP and URLs]]
+
+[[Lab 11.1: DNS Decode]]
+
+[[Lab 11.2: DNS and NSLOOKUP]]
+
+[[LAB 11.3: VLANS in Packet Tracer]]
+
+***
 ## [[Week 12: HTTP Intro]]
 * [[Week 13 and 14 Preview: HTTP]]
 
