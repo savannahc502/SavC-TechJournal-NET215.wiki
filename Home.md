@@ -94,10 +94,17 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 9.3: TCP Window Size and Retransmission]]
 
 ***
-## [[Week 10: UDP and DHCP]]
-* [[Assignment 10.1: DHCP Reading Chapter 9 from Practical Packet Analysis]]
-* [[Week 11 Preview: DNS and VLANS]]
+# Week 10: UDP and DHCP
 
+[[Assignment 10.1: DHCP Reading Chapter 9 from Practical Packet Analysis]]
+
+[[Week 11 Preview: DNS and VLANS]]
+
+[[Lab 10.: UDP Traffic Capture]]
+
+[[Lab 10.2: DHCP Decode]]
+
+***
 ## [[Week 11: DNS and VLANS]] 
 * [[Week 12 Preview: HTTP and URLs]]
 
