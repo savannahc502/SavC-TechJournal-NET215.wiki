@@ -22,14 +22,18 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 2.2: Packet Headers]]
 
 ***
-## [[Week 3: Layer 2 Addressing and ARP]]
+# Week 3: Layer 2 Addressing and ARP
 
-* [[Week 3 Notes: Chapter 5 TCP/IP Guide and Chapter 13 ARP]]
+[[Week 3 Notes: Chapter 5 TCP/IP Guide and Chapter 13 ARP]]
 
-* [[Week 4 Preview: Dynamic Routing, RIP, ICMP, and More]]
+[[Week 4 Preview: Dynamic Routing, RIP, ICMP, and More]]
+
+[[Lab 3.1: ARP Observation Lab]]
+
+[[Lab 3.2: MAC OUI and MAC Spoofing Lab]]
 
 
-
+***
 ## [[Week 4: Layer 3 IP Addressing and Headers]]
 
 * [[Week 4: Research on RIPv2 vs. OSPF]]
