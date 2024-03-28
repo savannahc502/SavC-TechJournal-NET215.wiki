@@ -4,12 +4,13 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 
 ***
 
-## [[Week 1: Intro to Wireshark, Protocols, and Headers]]
+# [Week 1: Intro to Wireshark, Protocols, and Headers
 
 [[Week 2 Preview: Packet Headers, OSI Review, Layering Models]]
 
 [[Lab 2.1: Intro to Wireshark]]
 
+***
 ## [[Week 2: OSI and TCP/IP Models]]
 
 * [[Week 2 Notes: OSI Reference Model Chapter 5]]
