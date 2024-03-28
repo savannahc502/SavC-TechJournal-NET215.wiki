@@ -11,11 +11,15 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 2.1: Intro to Wireshark]]
 
 ***
-# [[Week 2: OSI and TCP/IP Models]]
+# Week 2: OSI and TCP/IP Models
 
-* [[Week 2 Notes: OSI Reference Model Chapter 5]]
+[[Week 2 Notes: OSI Reference Model Chapter 5]]
 
-* [[Week 3 Preview: MAC and ARP]]
+[[Week 3 Preview: MAC and ARP]]
+
+[[Lab 2.1: OSI Observation Capture]]
+
+[[Lab 2.2: Packet Headers]]
 
 ***
 ## [[Week 3: Layer 2 Addressing and ARP]]
