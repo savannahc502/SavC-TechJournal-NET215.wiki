@@ -125,14 +125,19 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 12.2: Telnet and HTTP Class Activity]]
 
 ***
-## [[Week 13-15: HTTP and HTTPS]]
+# Week 13-15: HTTP and HTTPS
 
-* [[Assignment 14-1: HTTP Response Codes]]
-* [[Week 15 Preview: Cryptography and TLS]]
-* [[Assignment 15-1: HTTP(s) TLS]]
+[[Assignment 14-1: HTTP Response Codes]]
+
+[[Week 15 Preview: Cryptography and TLS]]
+
+[[Assignment 15-1: HTTP(s) TLS]]
+
+[[Lab 14.1: HTTP Status Code]]
+
+[[Lab 14.3: HTTP GET and POST Review]]
 
 ***
-
 Useful Links:
 * https://quizlet.com/377003268/network-protocols-midterm-review-flash-cards/
 * https://www.mattcompton.dev/techjournals/resources/
