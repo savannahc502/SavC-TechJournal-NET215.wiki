@@ -54,13 +54,17 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 5.1: Subnetting Worksheet]]
 
 ***
-## [[Week 6: Subnetting and VLSM]]
+# Week 6: Subnetting and VLSM
 
-* [[Assignment 6.1: Subnetting Enterprise]]
+[[Assignment 6.1: Subnetting Enterprise]]
 
-* [[Week 7 Preview: IPv6]]
+[[Week 7 Preview: IPv6]]
 
+[[Lab 6.1: Subnetting Enterprise Activity]]
 
+[[Lab 6.2: Simple Subnetting in Packet Tracer]]
+
+***
 ## [[Week 7: NAT and IPv6]]
 
 
