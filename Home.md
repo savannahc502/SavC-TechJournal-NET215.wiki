@@ -116,9 +116,15 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[LAB 11.3: VLANS in Packet Tracer]]
 
 ***
-## [[Week 12: HTTP Intro]]
-* [[Week 13 and 14 Preview: HTTP]]
+# Week 12: HTTP Intro
 
+[[Week 13 and 14 Preview: HTTP]]
+
+[[Lab 12.1 HTTP Capture Class Lab]]
+
+[[Lab 12.2: Telnet and HTTP Class Activity]]
+
+***
 ## [[Week 13-15: HTTP and HTTPS]]
 
 * [[Assignment 14-1: HTTP Response Codes]]
