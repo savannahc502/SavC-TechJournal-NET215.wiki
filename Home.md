@@ -70,12 +70,17 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 7.1: NAT in Packet Tracer]]
 
 ***
-## [[Week 8: Midterm and IPv6]]
+# Week 8: Midterm and IPv6
 
-* [[Assignment 8-1 IPv6 Packet Tracer]]
+[[Assignment 8-1 IPv6 Packet Tracer]]
 
-* [[Week 9 Preview: TCP]]
+[[Week 9 Preview: TCP]]
 
+[[Midterm Topics]]
+
+[[Lab 8.1: IPv6 Lab]]
+
+***
 ## [[Week 9: TCP]]
 
 * [[Assignment 9-1: TCP Analysis - Chapter 8 from Practical Packet Analysis]]
