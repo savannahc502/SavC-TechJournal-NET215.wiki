@@ -81,12 +81,19 @@ The titles of the week lead to the lab notes, and the sub headers underneath lin
 [[Lab 8.1: IPv6 Lab]]
 
 ***
-## [[Week 9: TCP]]
+# Week 9: TCP
 
-* [[Assignment 9-1: TCP Analysis - Chapter 8 from Practical Packet Analysis]]
+[[Assignment 9-1: TCP Analysis - Chapter 8 from Practical Packet Analysis]]
 
-* [[Week 10 Preview: UDP and DHCP]]
+[[Week 10 Preview: UDP and DHCP]]
 
+[[Lab 9.1: TCP Handshake and Connection Termination]]
+
+[[Lab 9.2: TCP Sequence Numbers Table]]
+
+[[Lab 9.3: TCP Window Size and Retransmission]]
+
+***
 ## [[Week 10: UDP and DHCP]]
 * [[Assignment 10.1: DHCP Reading Chapter 9 from Practical Packet Analysis]]
 * [[Week 11 Preview: DNS and VLANS]]
