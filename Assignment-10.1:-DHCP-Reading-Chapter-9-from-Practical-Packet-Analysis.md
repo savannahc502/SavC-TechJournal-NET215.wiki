@@ -48,6 +48,8 @@ _**The DHCP Initialization Process**_
 Out-of-lease: when a device has not gone through the DORA Initialization process yet or the IP address that was assigned to it has an expired lease. 
 * The In-Lease Renewal occurs when a device is still in the lease window but reboots -- in this case, the discover and offer packets are not needed. All other cases of renewal require a complete DORA process again. 
 
+By default, DHCP renewal happens at 50% of the lease time
+
 ***
 
 _**DHCP Options and Message Types**_
